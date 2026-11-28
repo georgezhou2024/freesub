@@ -13,8 +13,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 02 - george
   server: in.smrtai.top
   port: 443
@@ -26,9 +24,24 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 03 - george
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  server: 147.93.171.8
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
+  tls: true
+  servername: 147-93-171-8.sslip.io
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vpn-live
+    headers:
+      Host: 147-93-171-8.sslip.io
+- name: 🇮🇳 印度 (India) 04 - george
+  server: 13.140.74.242
   port: 443
   udp: true
   type: vless
@@ -40,6 +53,8 @@ proxies:
   network: ws
   ws-opts:
     path: /0175469f14317d82
+    headers:
+      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,6 +63,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 01 - george
   - 🇮🇳 印度 (India) 02 - george
   - 🇮🇳 印度 (India) 03 - george
+  - 🇮🇳 印度 (India) 04 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,5 +72,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 01 - george
   - 🇮🇳 印度 (India) 02 - george
   - 🇮🇳 印度 (India) 03 - george
+  - 🇮🇳 印度 (India) 04 - george
 rules:
 - MATCH,PROXIES
