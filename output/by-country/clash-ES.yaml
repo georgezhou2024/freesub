@@ -5,40 +5,40 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - george
-  server: 5.188.181.201
-  port: 9020
+  server: 108.181.71.154
+  port: 15996
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: BNmAXXxAHYpTRdzu
+  cipher: aes-128-gcm
+  password: 9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB
 - name: 🇪🇸 西班牙 (Spain) 02 - george
   server: 5.188.181.201
-  port: 9011
+  port: 9054
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
+  password: VcFuyXvND2yQWSFY
 - name: 🇪🇸 西班牙 (Spain) 03 - george
-  server: 5.188.181.201
-  port: 9042
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-- name: 🇪🇸 西班牙 (Spain) 04 - george
   server: 5.188.181.201
   port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: UkXRsXvR6buDMG2Y
-- name: 🇪🇸 西班牙 (Spain) 05 - george
+- name: 🇪🇸 西班牙 (Spain) 04 - george
   server: 5.188.181.201
-  port: 9027
+  port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
+  password: U6qnYRhfyDmn8sgn
+- name: 🇪🇸 西班牙 (Spain) 05 - george
+  server: 5.188.181.201
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
 - name: 🇪🇸 西班牙 (Spain) 06 - george
   server: 5.188.181.201
   port: 9019
@@ -47,42 +47,34 @@ proxies:
   cipher: aes-256-cfb
   password: GA9KzeEgvfxNrgmM
 - name: 🇪🇸 西班牙 (Spain) 07 - george
-  server: 5.188.181.201
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇪🇸 西班牙 (Spain) 08 - george
-  server: 5.188.181.201
-  port: 9003
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
-- name: 🇪🇸 西班牙 (Spain) 09 - george
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 10 - george
-  server: 108.181.71.154
-  port: 15996
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: 9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB
-- name: 🇪🇸 西班牙 (Spain) 11 - george
+- name: 🇪🇸 西班牙 (Spain) 08 - george
   server: 108.181.121.178
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 12 - george
-  server: 196.196.148.90
+- name: 🇪🇸 西班牙 (Spain) 09 - george
+  server: 46.28.71.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+    short-id: 0dfc23fe80778c00
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 10 - george
+  server: 196.199.122.2
   port: 443
   udp: true
   type: vless
@@ -92,21 +84,15 @@ proxies:
   reality-opts:
     public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
     short-id: 42426c882c5fcd41
-  servername: 7aa271t.es9.h1clayd.click
+  servername: 7aa271t.es1.h1clayd.click
   client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 13 - george
-  server: 83.147.18.3
-  port: 443
+- name: 🇪🇸 西班牙 (Spain) 11 - george
+  server: 85.155.226.213
+  port: 2089
   udp: true
-  type: vless
-  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
-    short-id: fd8cf7e1173f0edb
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o
 proxy-groups:
 - name: PROXIES
   type: select
@@ -123,8 +109,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 09 - george
   - 🇪🇸 西班牙 (Spain) 10 - george
   - 🇪🇸 西班牙 (Spain) 11 - george
-  - 🇪🇸 西班牙 (Spain) 12 - george
-  - 🇪🇸 西班牙 (Spain) 13 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -141,7 +125,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 09 - george
   - 🇪🇸 西班牙 (Spain) 10 - george
   - 🇪🇸 西班牙 (Spain) 11 - george
-  - 🇪🇸 西班牙 (Spain) 12 - george
-  - 🇪🇸 西班牙 (Spain) 13 - george
 rules:
 - MATCH,PROXIES
