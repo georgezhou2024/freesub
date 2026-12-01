@@ -4,7 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - george
+- name: 🇩🇪 德国 (Germany) 01 (移动家宽) - george
+  server: 47.254.170.95
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - george
   server: 188.132.174.62
   port: 42238
   udp: true
@@ -13,15 +20,27 @@ proxies:
   network: ws
   ws-opts:
     path: /websocket
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - george
-  server: rtifgjdr.df6h451rh.xin
+- name: 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - george
+  server: 130.94.95.126
   port: 443
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - george
+  type: vless
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  tls: true
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: 2da72ce6
+  servername: navi.bankrate.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - george
+  server: quick.634570.xyz
+  port: 34567
+  udp: true
+  type: hysteria2
+  password: alvin9999.com
+  sni: quick.634570.xyz
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - george
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -29,15 +48,7 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - george
-  server: ibsdsf.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george
+- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - george
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
@@ -45,43 +56,36 @@ proxies:
   password: 0324fbc29561
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 06 (移动家宽) - george
-  server: 47.254.170.95
-  port: 443
+- name: 🇰🇷 韩国 (South Korea) 07 (家宽) - george
+  server: 211.233.33.228
+  port: 8388
   udp: true
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 07 (移动家宽) - george
-  server: 47.254.128.109
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - george
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - george
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - george
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) - george
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - george
+  - 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - george
   - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - george
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - george
-  - 🇩🇪 德国 (Germany) 07 (移动家宽) - george
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - george
+  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - george
+  - 🇰🇷 韩国 (South Korea) 07 (家宽) - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - george
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - george
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - george
+  - 🇩🇪 德国 (Germany) 01 (移动家宽) - george
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - george
+  - 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - george
   - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - george
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george
-  - 🇩🇪 德国 (Germany) 06 (移动家宽) - george
-  - 🇩🇪 德国 (Germany) 07 (移动家宽) - george
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - george
+  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - george
+  - 🇰🇷 韩国 (South Korea) 07 (家宽) - george
 rules:
 - MATCH,PROXIES
