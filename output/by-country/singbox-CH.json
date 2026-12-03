@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 01 - george",
-      "server": "79.127.184.75",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 02 - george",
       "server": "23.166.88.189",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,8 +13,16 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 02 - george",
+      "server": "23.166.88.127",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 03 - george",
-      "server": "186.190.215.251",
+      "server": "79.127.184.75",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,23 +30,35 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 04 - george",
+      "server": "186.190.215.251",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 05 - george",
       "server": "208.69.78.133",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "ncIkubmoDGslAA"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 05 - george",
-      "server": "79.127.184.104",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "hysteria2",
+      "tag": "🇨🇭 瑞士 (Switzerland) 06 - george",
+      "server": "140.238.213.114",
+      "server_port": 50160,
+      "password": "84a506ca5aca505696a454d828420b3f",
+      "tls": {
+        "enabled": true,
+        "server_name": "140.238.213.114",
+        "insecure": true
+      }
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 06 - george",
-      "server": "134.195.199.16",
+      "tag": "🇨🇭 瑞士 (Switzerland) 07 - george",
+      "server": "23.166.88.229",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -55,7 +67,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -66,7 +78,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 07 - george",
+      "tag": "🇨🇭 瑞士 (Switzerland) 08 - george",
       "server": "186.190.215.47",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -87,7 +99,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇭 瑞士 (Switzerland) 08 - george",
+      "tag": "🇨🇭 瑞士 (Switzerland) 09 - george",
       "server": "186.190.215.4",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -100,7 +112,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 09 - george",
+      "tag": "🇨🇭 瑞士 (Switzerland) 10 - george",
       "server": "186.190.215.12",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -110,7 +122,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -121,7 +133,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 10 - george",
+      "tag": "🇨🇭 瑞士 (Switzerland) 11 - george",
       "server": "208.69.78.217",
       "server_port": 2053,
       "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
@@ -130,7 +142,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -141,8 +153,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 11 - george",
-      "server": "23.166.88.229",
+      "tag": "🇨🇭 瑞士 (Switzerland) 12 - george",
+      "server": "134.195.199.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -151,7 +163,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "ios"
         },
         "reality": {
           "enabled": true,
@@ -162,7 +174,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 瑞士 (Switzerland) 12 - george",
+      "tag": "🇨🇭 瑞士 (Switzerland) 13 - george",
       "server": "45.90.59.15",
       "server_port": 443,
       "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
@@ -183,8 +195,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 13 - george",
-      "server": "23.166.88.127",
+      "tag": "🇨🇭 瑞士 (Switzerland) 14 - george",
+      "server": "79.127.184.104",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -206,7 +218,8 @@
         "🇨🇭 瑞士 (Switzerland) 10 - george",
         "🇨🇭 瑞士 (Switzerland) 11 - george",
         "🇨🇭 瑞士 (Switzerland) 12 - george",
-        "🇨🇭 瑞士 (Switzerland) 13 - george"
+        "🇨🇭 瑞士 (Switzerland) 13 - george",
+        "🇨🇭 瑞士 (Switzerland) 14 - george"
       ]
     },
     {
@@ -225,7 +238,8 @@
         "🇨🇭 瑞士 (Switzerland) 10 - george",
         "🇨🇭 瑞士 (Switzerland) 11 - george",
         "🇨🇭 瑞士 (Switzerland) 12 - george",
-        "🇨🇭 瑞士 (Switzerland) 13 - george"
+        "🇨🇭 瑞士 (Switzerland) 13 - george",
+        "🇨🇭 瑞士 (Switzerland) 14 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
