@@ -1,0 +1,33 @@
+# Banwagong VPS single node - OpenClash / mihomo (Clash Meta)
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+proxies:
+  - name: "Banwagong-VPS"
+    type: vless
+    server: 176.122.134.24
+    port: 42890
+    uuid: da5d5080-e85e-4f87-a8cb-687f584551da
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.paypal.com
+    reality-opts:
+      public-key: W3KuD3ky-DXvPZx__hZ7sc6KD5X4YNwuZKkq8sMp5l4
+      fingerprint: chrome
+    client-fingerprint: chrome
+
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - "Banwagong-VPS"
+      - DIRECT
+
+rules:
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY
