@@ -5,26 +5,23 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - george",
-      "server": "194.110.247.29",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 01 - george",
+      "server": "46.28.67.55",
       "server_port": 443,
-      "uuid": "ca416814-a49f-4994-8558-b0475df6b217",
+      "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.aviasales.com",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "vpiV7ukvAQVCWcc5GDc9nhn0H1xedFeKmMXFEDChJiY",
-          "short_id": "0d7fa202"
+          "public_key": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
+          "short_id": "d06d78e974491b6e"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
@@ -32,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - george"
+        "🇷🇴 罗马尼亚 (Romania) 01 - george"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - george"
+        "🇷🇴 罗马尼亚 (Romania) 01 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

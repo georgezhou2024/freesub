@@ -7,21 +7,13 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - george",
       "server": "185.135.86.175",
-      "server_port": 9082,
+      "server_port": 9094,
       "method": "aes-256-cfb",
-      "password": "45xgMgm386pjWjTx"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - george",
-      "server": "185.135.86.175",
-      "server_port": 9033,
-      "method": "aes-256-cfb",
-      "password": "UTJA57ypk2XKQpnm"
+      "password": "rpgbNnU9rDDU4aWZ"
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - george",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - george",
       "server": "195.123.213.28",
       "server_port": 443,
       "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
@@ -46,8 +38,7 @@
       "outbounds": [
         "auto",
         "🇱🇻 拉脱维亚 (Latvia) 01 - george",
-        "🇱🇻 拉脱维亚 (Latvia) 02 - george",
-        "🇱🇻 拉脱维亚 (Latvia) 03 - george"
+        "🇱🇻 拉脱维亚 (Latvia) 02 - george"
       ]
     },
     {
@@ -55,8 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇻 拉脱维亚 (Latvia) 01 - george",
-        "🇱🇻 拉脱维亚 (Latvia) 02 - george",
-        "🇱🇻 拉脱维亚 (Latvia) 03 - george"
+        "🇱🇻 拉脱维亚 (Latvia) 02 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

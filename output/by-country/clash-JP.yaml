@@ -5,135 +5,125 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - george
-  server: 149.22.87.241
-  port: 443
+  server: 47.74.9.21
+  port: 5555
   udp: true
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 02 - george
-  server: 149.22.87.240
-  port: 443
+  server: 8.211.174.60
+  port: 5555
   udp: true
   type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 03 - george
-  server: 104.105.136.111
-  port: 1081
+  server: 8.216.14.14
+  port: 5555
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: JGDTowVz1zQjcA3II5u6mA
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 04 - george
-  server: 168.138.205.100
-  port: 53758
+  server: 8.209.222.150
+  port: 5555
   udp: true
   type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 05 - george
-  server: 8.216.9.190
+  server: 8.216.9.217
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 06 - george
-  server: 8.216.11.25
+  server: 8.216.9.42
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 07 - george
-  server: 8.216.8.185
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 08 - george
-  server: 149.22.87.204
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇯🇵 日本 (Japan) 09 - george
-  server: 47.245.42.226
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 10 - george
   server: 47.74.18.249
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
-- name: 🇯🇵 日本 (Japan) 11 - george
-  server: 8.216.10.204
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 12 - george
+- name: 🇯🇵 日本 (Japan) 08 - george
   server: 168.110.21.56
   port: 18461
   udp: true
   type: vless
   uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
-- name: 🇯🇵 日本 (Japan) 13 - george
-  server: 8.216.9.142
+- name: 🇯🇵 日本 (Japan) 09 - george
+  server: 8.211.128.146
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
-- name: 🇯🇵 日本 (Japan) 14 - george
-  server: 8.209.253.213
-  port: 5555
+- name: 🇯🇵 日本 (Japan) 10 - george
+  server: 103.106.228.33
+  port: 17938
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 15 - george
+  cipher: aes-128-gcm
+  password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
+- name: 🇯🇵 日本 (Japan) 11 - george
   server: 8.216.5.230
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
+- name: 🇯🇵 日本 (Japan) 12 - george
+  server: 8.216.18.167
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 13 - george
+  server: 8.216.9.15
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 14 - george
+  server: 47.74.40.77
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 15 - george
+  server: 8.216.8.84
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 16 - george
-  server: 8.216.8.176
-  port: 5555
+  server: jpa.123069.xyz
+  port: 53758
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
 - name: 🇯🇵 日本 (Japan) 17 - george
-  server: 47.91.16.50
-  port: 5555
+  server: 8.211.175.236
+  port: 8443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 'off'
+  skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 18 - george
-  server: 168.110.63.247
-  port: 8081
-  udp: true
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇯🇵 日本 (Japan) 19 - george
   server: 158.101.151.157
   port: 443
   udp: true
@@ -146,7 +136,7 @@ proxies:
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 20 - george
+- name: 🇯🇵 日本 (Japan) 19 - george
   server: 161.33.20.255
   port: 8880
   udp: true
@@ -157,26 +147,27 @@ proxies:
   network: ws
   ws-opts:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 21 - george
-  server: 129.225.181.46
-  port: 8443
+- name: 🇯🇵 日本 (Japan) 20 - george
+  server: 168.110.63.247
+  port: 8081
   udp: true
-  type: hysteria2
-  password: oracle_hy2_pass_2026
-  sni: 'off'
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 22 - george
-  server: 139.162.91.137
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vless
+- name: 🇯🇵 日本 (Japan) 21 - george
+  server: 139.162.91.182
   port: 443
   udp: true
   type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
   tls: true
   reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -184,6 +175,14 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 22 - george
+  server: jpk.wentibuxiaobuda.xyz
+  port: 9443
+  udp: true
+  type: trojan
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: false
 - name: 🇯🇵 日本 (Japan) 23 - george
   server: 139.162.91.247
   port: 443
@@ -202,12 +201,22 @@ proxies:
     headers:
       Host: itunes.apple.com
 - name: 🇯🇵 日本 (Japan) 24 - george
-  server: 47.74.27.11
-  port: 5555
+  server: 45.76.100.165
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
 - name: 🇯🇵 日本 (Japan) 25 - george
   server: 172.105.197.24
   port: 443
@@ -226,14 +235,31 @@ proxies:
     headers:
       Host: itunes.apple.com
 - name: 🇯🇵 日本 (Japan) 26 - george
-  server: 8wgwtvh-g03.jp05-h6-vm0.entry.fr0528.art
-  port: 46484
+  server: 209.33.171.73
+  port: 443
   udp: true
-  type: vmess
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  alterId: 1
-  cipher: auto
+  type: hysteria2
+  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
+  sni: counterorder.newbuzideas.org
+  skip-cert-verify: false
 - name: 🇯🇵 日本 (Japan) 27 - george
+  server: 139.162.91.137
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 28 - george
   server: 172.111.146.64
   port: 80
   udp: true
@@ -244,10 +270,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vmess/
-    headers:
-      Host: 172.111.146.64
-- name: 🇯🇵 日本 (Japan) 28 - george
-  server: 140.238.55.215
+- name: 🇯🇵 日本 (Japan) 29 - george
+  server: jp.075661.xyz
   port: 46935
   udp: true
   type: vless
@@ -259,27 +283,24 @@ proxies:
     short-id: e582410c5e3ccd68
   servername: yahoo.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 29 - george
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: 'off'
-  skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 30 - george
-  server: 168.138.43.75
-  port: 80
+  server: gls7yp6-g01.jp03-j7-vm0.entry.fr0528.art
+  port: 21581
   udp: true
   type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
+  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
+  alterId: 1
   cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 168.138.43.75
+  tls: true
+  servername: gls7yp6-g01.jp03-j7-vm0.entry.fr0528.art
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 31 - george
+  server: 84.247.155.196
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
 proxy-groups:
 - name: PROXIES
   type: select
@@ -315,6 +336,7 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 28 - george
   - 🇯🇵 日本 (Japan) 29 - george
   - 🇯🇵 日本 (Japan) 30 - george
+  - 🇯🇵 日本 (Japan) 31 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -350,5 +372,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 28 - george
   - 🇯🇵 日本 (Japan) 29 - george
   - 🇯🇵 日本 (Japan) 30 - george
+  - 🇯🇵 日本 (Japan) 31 - george
 rules:
 - MATCH,PROXIES
