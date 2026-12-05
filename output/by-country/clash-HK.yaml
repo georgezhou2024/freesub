@@ -5,6 +5,59 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - george
+  server: 27.124.5.86
+  port: 8388
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - george
+  server: 210.0.244.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4f802645-ef89-4ad4-8bb9-92304a7dafe5
+  tls: true
+  reality-opts:
+    public-key: LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4
+    short-id: ccbf79e34616
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - george
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - george
+  server: 7613bf60-tpneo0-u1dz9j-12hj8.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 5acc7a7c-d7ea-11eb-8673-f23c9164ca5d
+  sni: 7613bf60-tpneo0-u1dz9j-12hj8.nw4.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - george
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: nas.aizhzo.com
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - george
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/clashv8🇨🇳
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - george
   server: 202.146.222.54
   port: 443
   udp: true
@@ -12,51 +65,27 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - george
-  server: c39e9624-tmm5c0-twnp5a-ahsb.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
-  sni: c39e9624-tmm5c0-twnp5a-ahsb.nw4.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - george
-  server: 202.146.222.89
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/clashv8
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - george
-  server: 202.146.222.174
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/wangcai2
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - george
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - george
   server: 202.146.222.29
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%e2%89%a1%c6%92%c3%a7%c2%bf%e2%89%a1%c6%92%c3%a7%e2%94%82
+  sni: https://t.me/wangcai2üáüá
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - george
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - george
   server: 103.238.227.211
-  port: 21002
+  port: 21004
   udp: true
   type: vless
   uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
   tls: true
   reality-opts:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: f0e6a8bb98db3efd
+    short-id: 2f34703f16523c80
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - george
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - george
   server: 103.238.227.211
   port: 21001
   udp: true
@@ -68,7 +97,32 @@ proxies:
     short-id: b6dfd5c750351c57
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - george
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - george
+  server: 103.238.227.211
+  port: 21002
+  udp: true
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: f0e6a8bb98db3efd
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - george
+  server: chongshifei.cpminig.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: xh_D3hEMdpw9j_DrUEdOGd2jW7m8j2Y5NrD_4C_iJxw
+    short-id: b32324b18205
+  servername: www.hkex.com.hk
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - george
   server: 103.238.227.211
   port: 21003
   udp: true
@@ -80,23 +134,21 @@ proxies:
     short-id: eb9539689690d35c
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - george
-  server: 27.124.5.86
-  port: 8388
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - george
+  server: 213.176.92.148
+  port: 40647
   udp: true
   type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - george
-  server: 152.32.254.68
-  port: 5010
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - george
+  server: 119.236.249.180
+  port: 443
   udp: true
   type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: nas.aizhzo.com
+  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
+  sni: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
 proxy-groups:
 - name: PROXIES
   type: select
@@ -112,6 +164,11 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 08 - george
   - 🇭🇰 中国香港 (Hong Kong) 09 - george
   - 🇭🇰 中国香港 (Hong Kong) 10 - george
+  - 🇭🇰 中国香港 (Hong Kong) 11 - george
+  - 🇭🇰 中国香港 (Hong Kong) 12 - george
+  - 🇭🇰 中国香港 (Hong Kong) 13 - george
+  - 🇭🇰 中国香港 (Hong Kong) 14 - george
+  - 🇭🇰 中国香港 (Hong Kong) 15 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -127,5 +184,10 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 08 - george
   - 🇭🇰 中国香港 (Hong Kong) 09 - george
   - 🇭🇰 中国香港 (Hong Kong) 10 - george
+  - 🇭🇰 中国香港 (Hong Kong) 11 - george
+  - 🇭🇰 中国香港 (Hong Kong) 12 - george
+  - 🇭🇰 中国香港 (Hong Kong) 13 - george
+  - 🇭🇰 中国香港 (Hong Kong) 14 - george
+  - 🇭🇰 中国香港 (Hong Kong) 15 - george
 rules:
 - MATCH,PROXIES

@@ -7,17 +7,17 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - george",
       "server": "217.30.10.44",
-      "server_port": 9052,
+      "server_port": 9076,
       "method": "aes-256-cfb",
-      "password": "jt2ekBNc9HuVtm2a"
+      "password": "S2zDyyPcmZN2h8EC"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 02 - george",
       "server": "217.30.10.44",
-      "server_port": 9063,
+      "server_port": 9052,
       "method": "aes-256-cfb",
-      "password": "aQqJbtwFGcCCaeL3"
+      "password": "jt2ekBNc9HuVtm2a"
     },
     {
       "type": "shadowsocks",
@@ -30,9 +30,26 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 04 - george",
+      "server": "45.194.66.177",
+      "server_port": 443,
+      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "31tawwo0.virtual-network.lol",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 05 - george",
       "server": "191.217.253.12",
       "server_port": 443,
-      "uuid": "6dd17e9f-5b7c-466d-a53a-7c30f5dc8338",
+      "uuid": "c9dcf142-10a2-4864-8359-71d4a211b512",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -50,62 +67,35 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 05 - george",
-      "server": "144.31.171.20",
-      "server_port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 06 - george",
-      "server": "193.58.121.110",
+      "server": "d6ae3ft.pl4.nodegate.club",
       "server_port": 443,
-      "uuid": "0b5b95e6-2bf7-4e54-adf3-f0c5f718e4eb",
-      "tls": {
-        "enabled": true,
-        "server_name": "cat.meowcat.me",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "g30664a69a461"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 07 - george",
-      "server": "82.118.22.161",
-      "server_port": 443,
-      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "d6ae3ft.pl4.nodegate.club",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-          "short_id": "fa3ea655619a3e78"
+          "public_key": "Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0",
+          "short_id": "187fa174c9540a27"
         }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇵🇱 波兰 (Poland) 07 - george",
+      "server": "91.211.27.231",
+      "server_port": 42848,
+      "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
+      "tls": {
+        "enabled": true,
+        "server_name": "91.211.27.231",
+        "insecure": false
       }
     },
     {
@@ -130,27 +120,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 09 - george",
-      "server": "94.183.234.245",
-      "server_port": 443,
-      "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.bing.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc",
-          "short_id": "7f1e29593aa94ad1"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -162,8 +131,7 @@
         "🇵🇱 波兰 (Poland) 05 - george",
         "🇵🇱 波兰 (Poland) 06 - george",
         "🇵🇱 波兰 (Poland) 07 - george",
-        "🇵🇱 波兰 (Poland) 08 - george",
-        "🇵🇱 波兰 (Poland) 09 - george"
+        "🇵🇱 波兰 (Poland) 08 - george"
       ]
     },
     {
@@ -177,8 +145,7 @@
         "🇵🇱 波兰 (Poland) 05 - george",
         "🇵🇱 波兰 (Poland) 06 - george",
         "🇵🇱 波兰 (Poland) 07 - george",
-        "🇵🇱 波兰 (Poland) 08 - george",
-        "🇵🇱 波兰 (Poland) 09 - george"
+        "🇵🇱 波兰 (Poland) 08 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

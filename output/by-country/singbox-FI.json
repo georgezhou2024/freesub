@@ -32,15 +32,33 @@
       "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
       "transport": {
         "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "45.144.234.157"
-        }
+        "path": "/vless"
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 03 - george",
+      "server": "45.15.186.177",
+      "server_port": 23545,
+      "uuid": "fafb42e6-7d81-40aa-bf4d-e849f4136a5b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi-1.udpstream.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0",
+          "short_id": "4c9499e6fc251e0c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 04 - george",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -50,12 +68,32 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
           "short_id": "1b430b2d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 05 - george",
+      "server": "648bddt.fi6.hopnode.icu",
+      "server_port": 443,
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+      "tls": {
+        "enabled": true,
+        "server_name": "648bddt.fi6.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY",
+          "short_id": "2ded94f2e874a146"
         }
       }
     },
@@ -66,7 +104,9 @@
         "auto",
         "🇫🇮 芬兰 (Finland) 01 - george",
         "🇫🇮 芬兰 (Finland) 02 - george",
-        "🇫🇮 芬兰 (Finland) 03 - george"
+        "🇫🇮 芬兰 (Finland) 03 - george",
+        "🇫🇮 芬兰 (Finland) 04 - george",
+        "🇫🇮 芬兰 (Finland) 05 - george"
       ]
     },
     {
@@ -75,7 +115,9 @@
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01 - george",
         "🇫🇮 芬兰 (Finland) 02 - george",
-        "🇫🇮 芬兰 (Finland) 03 - george"
+        "🇫🇮 芬兰 (Finland) 03 - george",
+        "🇫🇮 芬兰 (Finland) 04 - george",
+        "🇫🇮 芬兰 (Finland) 05 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

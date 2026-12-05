@@ -26,9 +26,20 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 45.144.234.157
 - name: 🇫🇮 芬兰 (Finland) 03 - george
+  server: 45.15.186.177
+  port: 23545
+  udp: true
+  type: vless
+  uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+  servername: fi-1.udpstream.shop
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 - george
   server: 77.83.247.149
   port: 443
   udp: true
@@ -40,7 +51,19 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: ''
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - george
+  server: 648bddt.fi6.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  reality-opts:
+    public-key: rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY
+    short-id: 2ded94f2e874a146
+  servername: 648bddt.fi6.hopnode.icu
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +72,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - george
   - 🇫🇮 芬兰 (Finland) 02 - george
   - 🇫🇮 芬兰 (Finland) 03 - george
+  - 🇫🇮 芬兰 (Finland) 04 - george
+  - 🇫🇮 芬兰 (Finland) 05 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +82,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - george
   - 🇫🇮 芬兰 (Finland) 02 - george
   - 🇫🇮 芬兰 (Finland) 03 - george
+  - 🇫🇮 芬兰 (Finland) 04 - george
+  - 🇫🇮 芬兰 (Finland) 05 - george
 rules:
 - MATCH,PROXIES
