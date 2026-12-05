@@ -6,30 +6,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01 - george",
-      "server": "108.181.121.178",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "WSyL4XTwNsdv"
+      "server": "5.188.181.201",
+      "server_port": 9003,
+      "method": "aes-256-cfb",
+      "password": "JdmRK9gMEqFgs8nP"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 02 - george",
-      "server": "212.227.235.66",
-      "server_port": 2053,
-      "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU",
-          "short_id": "385366c80310403d"
-        }
-      }
+      "server": "5.188.181.201",
+      "server_port": 9011,
+      "method": "aes-256-cfb",
+      "password": "M3t2ZEQcMGRWBjRa"
     },
     {
       "type": "shadowsocks",
@@ -40,49 +28,32 @@
       "password": "qItG8SueYQcP"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 04 - george",
-      "server": "5.188.181.201",
-      "server_port": 9037,
-      "method": "aes-256-cfb",
-      "password": "TN2YqghxeFDKZfLU"
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 05 - george",
-      "server": "46.28.71.247",
-      "server_port": 443,
-      "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇪🇸 西班牙 (Spain) 04 - george",
+      "server": "212.227.235.66",
+      "server_port": 2053,
+      "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
-          "short_id": "0dfc23fe80778c00"
+          "public_key": "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU",
+          "short_id": "385366c80310403d"
         }
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 06 - george",
-      "server": "5.188.181.201",
-      "server_port": 9031,
-      "method": "aes-256-cfb",
-      "password": "BwcAUZk8hUFAkDGN"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 07 - george",
-      "server": "5.188.181.201",
-      "server_port": 9042,
-      "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
+      "tag": "🇪🇸 西班牙 (Spain) 05 - george",
+      "server": "108.181.121.178",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "WSyL4XTwNsdv"
     },
     {
       "type": "selector",
@@ -93,9 +64,7 @@
         "🇪🇸 西班牙 (Spain) 02 - george",
         "🇪🇸 西班牙 (Spain) 03 - george",
         "🇪🇸 西班牙 (Spain) 04 - george",
-        "🇪🇸 西班牙 (Spain) 05 - george",
-        "🇪🇸 西班牙 (Spain) 06 - george",
-        "🇪🇸 西班牙 (Spain) 07 - george"
+        "🇪🇸 西班牙 (Spain) 05 - george"
       ]
     },
     {
@@ -106,9 +75,7 @@
         "🇪🇸 西班牙 (Spain) 02 - george",
         "🇪🇸 西班牙 (Spain) 03 - george",
         "🇪🇸 西班牙 (Spain) 04 - george",
-        "🇪🇸 西班牙 (Spain) 05 - george",
-        "🇪🇸 西班牙 (Spain) 06 - george",
-        "🇪🇸 西班牙 (Spain) 07 - george"
+        "🇪🇸 西班牙 (Spain) 05 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
