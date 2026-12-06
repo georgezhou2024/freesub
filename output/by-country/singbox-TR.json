@@ -4,26 +4,35 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - george",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
+      "server": "188.132.174.237",
+      "server_port": 44309,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - george",
+      "server": "194.87.41.228",
+      "server_port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+      "password": "JU2q16VbzePsdasZEbPXWT"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 - george"
+        "🇹🇷 土耳其 (Turkey) 01 - george",
+        "🇹🇷 土耳其 (Turkey) 02 - george"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - george"
+        "🇹🇷 土耳其 (Turkey) 01 - george",
+        "🇹🇷 土耳其 (Turkey) 02 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
