@@ -7,21 +7,13 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - george",
       "server": "195.238.126.20",
-      "server_port": 9012,
+      "server_port": 9078,
       "method": "aes-256-cfb",
-      "password": "xaupMUvhptwxdDUg"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - george",
-      "server": "195.238.126.20",
-      "server_port": 9008,
-      "method": "aes-256-cfb",
-      "password": "y9VURyNzJWNRYEGQ"
+      "password": "JCJpbRbQZNw9XFZG"
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - george",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - george",
       "server": "lt.glassgrove.cloud",
       "server_port": 443,
       "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
@@ -46,8 +38,7 @@
       "outbounds": [
         "auto",
         "🇱🇹 立陶宛 (Lithuania) 01 - george",
-        "🇱🇹 立陶宛 (Lithuania) 02 - george",
-        "🇱🇹 立陶宛 (Lithuania) 03 - george"
+        "🇱🇹 立陶宛 (Lithuania) 02 - george"
       ]
     },
     {
@@ -55,8 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇹 立陶宛 (Lithuania) 01 - george",
-        "🇱🇹 立陶宛 (Lithuania) 02 - george",
-        "🇱🇹 立陶宛 (Lithuania) 03 - george"
+        "🇱🇹 立陶宛 (Lithuania) 02 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

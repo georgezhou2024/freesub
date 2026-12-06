@@ -5,20 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - george
-  server: 202.146.222.174
-  port: 443
+  server: 213.176.92.148
+  port: 40647
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.174
-  skip-cert-verify: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - george
-  server: 202.146.222.89
+  server: 202.146.222.54
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3
+  sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 03 - george
   server: 218.102.165.5
@@ -42,17 +41,25 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/wangcai2üá
+  sni: 202.146.222.29
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 06 - george
-  server: 202.146.222.54
+  server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
+  sni: 202.146.222.89
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 07 - george
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - george
   server: 91.199.84.134
   port: 443
   udp: true
@@ -62,22 +69,7 @@ proxies:
   servername: speedtest.net
   skip-cert-verify: true
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - george
-  server: 71cef67c-tpwo00-tr6hvd-tng5.nw4.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 2ec58858-976b-11ea-82ef-f23c9164ca5d
-  sni: 71cef67c-tpwo00-tr6hvd-tng5.nw4.hyhuawei.com
-  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 09 - george
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - george
   server: 103.238.227.211
   port: 21002
   udp: true
@@ -89,7 +81,7 @@ proxies:
     short-id: f0e6a8bb98db3efd
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - george
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - george
   server: 103.238.227.211
   port: 21004
   udp: true
@@ -101,7 +93,7 @@ proxies:
     short-id: 2f34703f16523c80
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - george
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - george
   server: 103.238.227.211
   port: 21001
   udp: true
@@ -112,8 +104,8 @@ proxies:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
     short-id: b6dfd5c750351c57
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - george
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - george
   server: 103.238.227.211
   port: 21003
   udp: true
@@ -124,16 +116,8 @@ proxies:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
     short-id: eb9539689690d35c
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - george
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 15 - george
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - george
   server: 8.217.1.203
   port: 8443
   udp: true
@@ -146,6 +130,17 @@ proxies:
     short-id: 0bf55f64
   servername: www.apple.com
   client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - george
+  server: 91.99.169.165
+  port: 8443
+  udp: true
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
 proxy-groups:
 - name: PROXIES
   type: select
@@ -165,7 +160,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 12 - george
   - 🇭🇰 中国香港 (Hong Kong) 13 - george
   - 🇭🇰 中国香港 (Hong Kong) 14 - george
-  - 🇭🇰 中国香港 (Hong Kong) 15 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -185,6 +179,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 12 - george
   - 🇭🇰 中国香港 (Hong Kong) 13 - george
   - 🇭🇰 中国香港 (Hong Kong) 14 - george
-  - 🇭🇰 中国香港 (Hong Kong) 15 - george
 rules:
 - MATCH,PROXIES

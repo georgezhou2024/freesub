@@ -4,19 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇦🇺 澳大利亚 (Australia) 01 - george",
-      "server": "152.67.115.203",
+      "type": "trojan",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 01 - george",
+      "server": "179.43.156.121",
       "server_port": 443,
-      "password": "633bc3be486b646190661ac2387c150a",
+      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.com",
+        "server_name": "44-ml-2.ccc4vortex.top",
         "insecure": true
       },
-      "obfs": {
-        "type": "salamander",
-        "password": "850a3fb1cd33a28f12d837578ae1a2e7"
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "44-ml-2.ccc4vortex.top"
+        }
       }
     },
     {
@@ -24,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇺 澳大利亚 (Australia) 01 - george"
+        "🇲🇾 马来西亚 (Malaysia) 01 - george"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01 - george"
+        "🇲🇾 马来西亚 (Malaysia) 01 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,6 +5,37 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - george
+  server: 37.235.217.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 02 - george
+  server: 37.235.217.232
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 03 - george
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+- name: 🇷🇺 俄罗斯 (Russia) 04 - george
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -16,21 +47,14 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 02 - george
-  server: 176.57.215.54
-  port: 37508
+- name: 🇷🇺 俄罗斯 (Russia) 05 - george
+  server: 103.88.243.142
+  port: 11592
   udp: true
-  type: vless
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
-  tls: true
-  reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-    short-id: d3
-  servername: www.oracle.com
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
+  type: hysteria2
+  password: 41edb44c8e
+  sni: 103.88.243.142
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -38,6 +62,9 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - george
   - 🇷🇺 俄罗斯 (Russia) 02 - george
+  - 🇷🇺 俄罗斯 (Russia) 03 - george
+  - 🇷🇺 俄罗斯 (Russia) 04 - george
+  - 🇷🇺 俄罗斯 (Russia) 05 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,5 +72,8 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - george
   - 🇷🇺 俄罗斯 (Russia) 02 - george
+  - 🇷🇺 俄罗斯 (Russia) 03 - george
+  - 🇷🇺 俄罗斯 (Russia) 04 - george
+  - 🇷🇺 俄罗斯 (Russia) 05 - george
 rules:
 - MATCH,PROXIES
