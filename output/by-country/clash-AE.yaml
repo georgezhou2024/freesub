@@ -12,33 +12,20 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 02 - george
-  server: 151.241.19.29
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 03 - george
   server: 89.125.151.127
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: 2RXtncRmxOCPnNJvr9E2Ko
-- name: 🇦🇪 阿联酋 (UAE) 04 - george
-  server: 212.192.3.63
-  port: 9543
+- name: 🇦🇪 阿联酋 (UAE) 03 - george
+  server: 151.241.19.29
+  port: 19999
   udp: true
-  type: vless
-  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 05 - george
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 04 - george
   server: 144.31.130.140
   port: 443
   udp: true
@@ -51,30 +38,20 @@ proxies:
     short-id: eda3fdbedf69a6a3
   servername: ae1.nfnpx.online
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 06 - george
-  server: 95.174.68.188
-  port: 14430
+- name: 🇦🇪 阿联酋 (UAE) 05 - george
+  server: 212.192.3.113
+  port: 9543
   udp: true
   type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 07 - george
-  server: static.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
   tls: true
-  servername: static.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇦🇪 阿联酋 (UAE) 08 - george
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 06 - george
   server: 84.235.244.108
   port: 22573
   udp: true
@@ -85,6 +62,17 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 07 - george
+  server: 95.174.68.188
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 proxy-groups:
 - name: PROXIES
   type: select
@@ -97,7 +85,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - george
   - 🇦🇪 阿联酋 (UAE) 06 - george
   - 🇦🇪 阿联酋 (UAE) 07 - george
-  - 🇦🇪 阿联酋 (UAE) 08 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -110,6 +97,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 05 - george
   - 🇦🇪 阿联酋 (UAE) 06 - george
   - 🇦🇪 阿联酋 (UAE) 07 - george
-  - 🇦🇪 阿联酋 (UAE) 08 - george
 rules:
 - MATCH,PROXIES

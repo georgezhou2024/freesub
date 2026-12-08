@@ -4,12 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇷🇴 罗马尼亚 (Romania) 01 - george",
-      "server": "82.152.132.211",
-      "server_port": 8044,
-      "method": "chacha20-ietf-poly1305",
-      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
+      "server": "185.156.44.99",
+      "server_port": 443,
+      "password": "gf1:gfhysteria2024",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.amazon.com",
+        "insecure": true
+      }
     },
     {
       "type": "vless",
@@ -33,12 +37,25 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - george",
+      "server": "72.5.43.195",
+      "server_port": 443,
+      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
+      "tls": {
+        "enabled": true,
+        "server_name": "buch-3.turbo-tunnel.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - george",
-        "🇷🇴 罗马尼亚 (Romania) 02 - george"
+        "🇷🇴 罗马尼亚 (Romania) 02 - george",
+        "🇷🇴 罗马尼亚 (Romania) 03 - george"
       ]
     },
     {
@@ -46,7 +63,8 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - george",
-        "🇷🇴 罗马尼亚 (Romania) 02 - george"
+        "🇷🇴 罗马尼亚 (Romania) 02 - george",
+        "🇷🇴 罗马尼亚 (Romania) 03 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
