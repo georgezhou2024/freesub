@@ -7,37 +7,21 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - george",
       "server": "185.135.86.175",
-      "server_port": 9094,
-      "method": "aes-256-cfb",
-      "password": "rpgbNnU9rDDU4aWZ"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - george",
-      "server": "185.135.86.175",
       "server_port": 9034,
       "method": "aes-256-cfb",
       "password": "Yg4MbdXFQ9HFFVY6"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - george",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - george",
       "server": "185.135.86.175",
-      "server_port": 9086,
+      "server_port": 9033,
       "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - george",
-      "server": "185.135.86.175",
-      "server_port": 9068,
-      "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
+      "password": "UTJA57ypk2XKQpnm"
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - george",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - george",
       "server": "195.123.213.28",
       "server_port": 443,
       "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
@@ -58,26 +42,380 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - george",
-      "server": "144.31.18.183",
-      "server_port": 8443,
-      "uuid": "868f8edb-1dad-4ce5-bb3a-57eee507650b",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - george",
+      "server": "217.60.60.38",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
       "tls": {
         "enabled": true,
-        "server_name": "lv1front.alexdevtool.com",
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8",
-          "short_id": "a7c29e15f40b8d63"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - george",
+      "server": "31.59.41.159",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - george",
+      "server": "5.175.236.54",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - george",
+      "server": "31.56.206.215",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - george",
+      "server": "94.183.190.163",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 09 - george",
+      "server": "5.175.236.36",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 10 - george",
+      "server": "188.253.23.41",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 11 - george",
+      "server": "5.175.236.58",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 12 - george",
+      "server": "104.252.127.58",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 13 - george",
+      "server": "31.57.26.96",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 14 - george",
+      "server": "85.31.102.163",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 15 - george",
+      "server": "217.177.34.98",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 16 - george",
+      "server": "193.124.22.212",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 17 - george",
+      "server": "46.8.237.3",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 18 - george",
+      "server": "dl.plumstatic.com",
+      "server_port": 443,
+      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.plumstatic.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 19 - george",
+      "server": "s3.plumstatic.com",
+      "server_port": 443,
+      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "tls": {
+        "enabled": true,
+        "server_name": "s3.plumstatic.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 20 - george",
+      "server": "45.38.143.210",
+      "server_port": 30584,
+      "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
+      "tls": {
+        "enabled": true,
+        "server_name": "m.vk.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y",
+          "short_id": "67ece882d65d0f1a"
+        }
       }
     },
     {
@@ -90,7 +428,21 @@
         "🇱🇻 拉脱维亚 (Latvia) 03 - george",
         "🇱🇻 拉脱维亚 (Latvia) 04 - george",
         "🇱🇻 拉脱维亚 (Latvia) 05 - george",
-        "🇱🇻 拉脱维亚 (Latvia) 06 - george"
+        "🇱🇻 拉脱维亚 (Latvia) 06 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 07 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 08 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 09 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 10 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 11 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 12 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 13 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 14 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 15 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 16 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 17 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 18 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 19 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 20 - george"
       ]
     },
     {
@@ -102,7 +454,21 @@
         "🇱🇻 拉脱维亚 (Latvia) 03 - george",
         "🇱🇻 拉脱维亚 (Latvia) 04 - george",
         "🇱🇻 拉脱维亚 (Latvia) 05 - george",
-        "🇱🇻 拉脱维亚 (Latvia) 06 - george"
+        "🇱🇻 拉脱维亚 (Latvia) 06 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 07 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 08 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 09 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 10 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 11 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 12 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 13 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 14 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 15 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 16 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 17 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 18 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 19 - george",
+        "🇱🇻 拉脱维亚 (Latvia) 20 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
