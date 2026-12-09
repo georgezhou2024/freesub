@@ -18,6 +18,14 @@ proxies:
   servername: tr1.nfnpx.online
   client-fingerprint: chrome
 - name: 🇹🇷 土耳其 (Turkey) 02 - george
+  server: tr-bur-01.theunknows.com
+  port: 444
+  udp: true
+  type: hysteria2
+  password: a8dffcbf-d83e-4711-8694-3a865c39704f
+  sni: tr-bur-01.theunknows.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 03 - george
   server: 78.135.73.190
   port: 443
   udp: true
@@ -32,8 +40,8 @@ proxies:
     path: /2PDrNF7CCXQrRUSXflJ1Mw3l
     headers:
       Host: direct-turkey.gamecenter-apple.info
-- name: 🇹🇷 土耳其 (Turkey) 03 - george
-  server: tr.subscriptionservice.ir
+- name: 🇹🇷 土耳其 (Turkey) 04 - george
+  server: 107.161.174.215
   port: 2089
   udp: true
   type: ss
@@ -47,6 +55,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - george
   - 🇹🇷 土耳其 (Turkey) 02 - george
   - 🇹🇷 土耳其 (Turkey) 03 - george
+  - 🇹🇷 土耳其 (Turkey) 04 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,5 +64,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - george
   - 🇹🇷 土耳其 (Turkey) 02 - george
   - 🇹🇷 土耳其 (Turkey) 03 - george
+  - 🇹🇷 土耳其 (Turkey) 04 - george
 rules:
 - MATCH,PROXIES

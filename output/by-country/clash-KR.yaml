@@ -5,26 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - george
-  server: 13.124.183.182
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 02 - george
   server: 3.36.122.11
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 03 - george
-  server: 203.236.144.48
-  port: 8388
+- name: 🇰🇷 韩国 (South Korea) 02 - george
+  server: 13.124.183.182
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: NekoClaudeKorean2026!
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇰🇷 韩国 (South Korea) 03 - george
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: www.bing.com,kr
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 04 - george
   server: 129.154.61.196
   port: 800
@@ -34,22 +35,6 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 05 - george
-  server: 152.70.237.123
-  port: 2053
-  udp: true
-  type: hysteria2
-  password: maintell
-  sni: 152.70.237.123
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 06 - george
-  server: 132.226.226.189
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: 132.226.226.189
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 07 - george
   server: 152.69.226.63
   port: 25555
   udp: true
@@ -58,15 +43,15 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- name: 🇰🇷 韩国 (South Korea) 08 - george
-  server: 152.67.200.82
+- name: 🇰🇷 韩国 (South Korea) 06 - george
+  server: 152.69.231.175
   port: 50160
   udp: true
   type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: 'off'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: off,kr
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 09 - george
+- name: 🇰🇷 韩国 (South Korea) 07 - george
   server: 151.245.106.49
   port: 2053
   udp: true
@@ -90,8 +75,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05 - george
   - 🇰🇷 韩国 (South Korea) 06 - george
   - 🇰🇷 韩国 (South Korea) 07 - george
-  - 🇰🇷 韩国 (South Korea) 08 - george
-  - 🇰🇷 韩国 (South Korea) 09 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -104,7 +87,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 05 - george
   - 🇰🇷 韩国 (South Korea) 06 - george
   - 🇰🇷 韩国 (South Korea) 07 - george
-  - 🇰🇷 韩国 (South Korea) 08 - george
-  - 🇰🇷 韩国 (South Korea) 09 - george
 rules:
 - MATCH,PROXIES

@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇰🇷 韩国 (South Korea) 01 - george",
-      "server": "13.124.183.182",
-      "server_port": 443,
-      "method": "aes-256-cfb",
-      "password": "amazonskr05"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 02 - george",
       "server": "3.36.122.11",
       "server_port": 443,
       "method": "aes-256-cfb",
@@ -21,11 +13,23 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 02 - george",
+      "server": "13.124.183.182",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "hysteria2",
       "tag": "🇰🇷 韩国 (South Korea) 03 - george",
-      "server": "203.236.144.48",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "NekoClaudeKorean2026!"
+      "server": "132.226.226.189",
+      "server_port": 50160,
+      "password": "1671a252e2a97dc2bda4e515475931da",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com,kr",
+        "insecure": true
+      }
     },
     {
       "type": "vmess",
@@ -36,32 +40,8 @@
       "security": "auto"
     },
     {
-      "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 05 - george",
-      "server": "152.70.237.123",
-      "server_port": 2053,
-      "password": "maintell",
-      "tls": {
-        "enabled": true,
-        "server_name": "152.70.237.123",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 06 - george",
-      "server": "132.226.226.189",
-      "server_port": 50160,
-      "password": "1671a252e2a97dc2bda4e515475931da",
-      "tls": {
-        "enabled": true,
-        "server_name": "132.226.226.189",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 07 - george",
+      "tag": "🇰🇷 韩国 (South Korea) 05 - george",
       "server": "152.69.226.63",
       "server_port": 25555,
       "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
@@ -72,19 +52,19 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 08 - george",
-      "server": "152.67.200.82",
+      "tag": "🇰🇷 韩国 (South Korea) 06 - george",
+      "server": "152.69.231.175",
       "server_port": 50160,
-      "password": "3d7634af8cb2c6cb4bac1c0efad8b43d",
+      "password": "1beb216e3f60aea9555dae60d219a5ca",
       "tls": {
         "enabled": true,
-        "server_name": "off",
+        "server_name": "off,kr",
         "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 09 - george",
+      "tag": "🇰🇷 韩国 (South Korea) 07 - george",
       "server": "151.245.106.49",
       "server_port": 2053,
       "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
@@ -113,9 +93,7 @@
         "🇰🇷 韩国 (South Korea) 04 - george",
         "🇰🇷 韩国 (South Korea) 05 - george",
         "🇰🇷 韩国 (South Korea) 06 - george",
-        "🇰🇷 韩国 (South Korea) 07 - george",
-        "🇰🇷 韩国 (South Korea) 08 - george",
-        "🇰🇷 韩国 (South Korea) 09 - george"
+        "🇰🇷 韩国 (South Korea) 07 - george"
       ]
     },
     {
@@ -128,9 +106,7 @@
         "🇰🇷 韩国 (South Korea) 04 - george",
         "🇰🇷 韩国 (South Korea) 05 - george",
         "🇰🇷 韩国 (South Korea) 06 - george",
-        "🇰🇷 韩国 (South Korea) 07 - george",
-        "🇰🇷 韩国 (South Korea) 08 - george",
-        "🇰🇷 韩国 (South Korea) 09 - george"
+        "🇰🇷 韩国 (South Korea) 07 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
