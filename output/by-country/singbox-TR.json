@@ -4,8 +4,39 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - george",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - george",
+      "server": "45.141.148.251",
+      "server_port": 2083,
+      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.141.148.251",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "insta-52d8d9b3"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - george",
       "server": "144.31.130.96",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -25,20 +56,34 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - george",
-      "server": "tr-bur-01.theunknows.com",
-      "server_port": 444,
-      "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - george",
+      "server": "45.141.148.251",
+      "server_port": 2087,
+      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
       "tls": {
         "enabled": true,
-        "server_name": "tr-bur-01.theunknows.com",
-        "insecure": false
+        "server_name": "45.141.148.251",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/yt-28aa510a",
+        "headers": {
+          "Host": "45.141.148.251"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - george",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - george",
       "server": "78.135.73.190",
       "server_port": 443,
       "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
@@ -63,14 +108,6 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - george",
-      "server": "107.161.174.215",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -78,7 +115,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - george",
         "🇹🇷 土耳其 (Turkey) 02 - george",
         "🇹🇷 土耳其 (Turkey) 03 - george",
-        "🇹🇷 土耳其 (Turkey) 04 - george"
+        "🇹🇷 土耳其 (Turkey) 04 - george",
+        "🇹🇷 土耳其 (Turkey) 05 - george"
       ]
     },
     {
@@ -88,7 +126,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - george",
         "🇹🇷 土耳其 (Turkey) 02 - george",
         "🇹🇷 土耳其 (Turkey) 03 - george",
-        "🇹🇷 土耳其 (Turkey) 04 - george"
+        "🇹🇷 土耳其 (Turkey) 04 - george",
+        "🇹🇷 土耳其 (Turkey) 05 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
