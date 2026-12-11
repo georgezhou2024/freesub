@@ -4,39 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - george",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - george",
-      "server": "45.141.148.251",
-      "server_port": 2083,
-      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.141.148.251",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "insta-52d8d9b3"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - george",
       "server": "144.31.130.96",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -57,55 +26,31 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - george",
-      "server": "45.141.148.251",
-      "server_port": 2087,
-      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - george",
+      "server": "b2f3fet.tr2.safetunn.shop",
+      "server_port": 443,
+      "uuid": "d3f69409-2298-4d9f-adf1-c90812f0bffa",
       "tls": {
         "enabled": true,
-        "server_name": "45.141.148.251",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "b2f3fet.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/yt-28aa510a",
-        "headers": {
-          "Host": "45.141.148.251"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE",
+          "short_id": "246659a22149b0bf"
         }
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 05 - george",
-      "server": "78.135.73.190",
-      "server_port": 443,
-      "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
-      "tls": {
-        "enabled": true,
-        "server_name": "direct-turkey.gamecenter-apple.info",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/2PDrNF7CCXQrRUSXflJ1Mw3l",
-        "headers": {
-          "Host": "direct-turkey.gamecenter-apple.info"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - george",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
     },
     {
       "type": "selector",
@@ -114,9 +59,7 @@
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - george",
         "🇹🇷 土耳其 (Turkey) 02 - george",
-        "🇹🇷 土耳其 (Turkey) 03 - george",
-        "🇹🇷 土耳其 (Turkey) 04 - george",
-        "🇹🇷 土耳其 (Turkey) 05 - george"
+        "🇹🇷 土耳其 (Turkey) 03 - george"
       ]
     },
     {
@@ -125,9 +68,7 @@
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - george",
         "🇹🇷 土耳其 (Turkey) 02 - george",
-        "🇹🇷 土耳其 (Turkey) 03 - george",
-        "🇹🇷 土耳其 (Turkey) 04 - george",
-        "🇹🇷 土耳其 (Turkey) 05 - george"
+        "🇹🇷 土耳其 (Turkey) 03 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

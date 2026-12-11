@@ -5,22 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇩🇰 丹麦 (Denmark) 01 - george",
-      "server": "9.205.153.93",
+      "tag": "🇲🇲 缅甸 (Myanmar) 01 - george",
+      "server": "104.21.75.4",
       "server_port": 443,
-      "uuid": "4001213f-540e-42b3-8b70-b812a6ae981f",
-      "flow": "xtls-rprx-vision",
+      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6",
       "tls": {
         "enabled": true,
-        "server_name": "www.msftconnecttest.com",
+        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg",
-          "short_id": "3e58f1cd0d95a553"
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0",
+        "headers": {
+          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
         }
       }
     },
@@ -29,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇰 丹麦 (Denmark) 01 - george"
+        "🇲🇲 缅甸 (Myanmar) 01 - george"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇰 丹麦 (Denmark) 01 - george"
+        "🇲🇲 缅甸 (Myanmar) 01 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

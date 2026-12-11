@@ -38,7 +38,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: edge
 - name: 🇸🇪 瑞典 (Sweden) 04 - george
   server: 138.199.55.246
   port: 52014
@@ -51,7 +51,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: edge
 - name: 🇸🇪 瑞典 (Sweden) 05 - george
   server: 62.93.166.155
   port: 52014
@@ -64,9 +64,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇸🇪 瑞典 (Sweden) 06 - george
-  server: 62.93.166.184
+  server: 138.199.55.230
   port: 1270
   udp: true
   type: vmess
@@ -77,7 +77,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 07 - george
-  server: 138.199.55.230
+  server: 62.93.166.184
   port: 1270
   udp: true
   type: vmess
@@ -96,19 +96,11 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 (Sweden) 09 - george
-  server: 177.3.209.210
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a297506d-7144-40dd-95a8-8f36294ca7ba
-  sni: se.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 10 - george
   server: 212.2.36.103
   port: 443
   udp: true
@@ -120,26 +112,21 @@ proxies:
     public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
     short-id: a712c20c9ae9fc24
   servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 11 - george
-  server: 153.56.228.241
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 10 - george
+  server: 177.3.209.36
   port: 443
   udp: true
   type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
   tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 12 - george
-  server: credit.last-man-app.tokenized.name
-  port: 21651
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: XHbRB1uM9/vtq6iPbra5YfK8SuzZtvOdfyJsYtyCg+Q=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  servername: se3.mmgse.dynv6.net
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws-direct-se3
+    headers:
+      Host: se3.mmgse.dynv6.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -155,8 +142,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 08 - george
   - 🇸🇪 瑞典 (Sweden) 09 - george
   - 🇸🇪 瑞典 (Sweden) 10 - george
-  - 🇸🇪 瑞典 (Sweden) 11 - george
-  - 🇸🇪 瑞典 (Sweden) 12 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -172,7 +157,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 08 - george
   - 🇸🇪 瑞典 (Sweden) 09 - george
   - 🇸🇪 瑞典 (Sweden) 10 - george
-  - 🇸🇪 瑞典 (Sweden) 11 - george
-  - 🇸🇪 瑞典 (Sweden) 12 - george
 rules:
 - MATCH,PROXIES

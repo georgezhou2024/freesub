@@ -9,11 +9,23 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
+      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": true
+      }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - george",
       "server": "9a7c6ct.msk5.hopnode.icu",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -23,7 +35,7 @@
         "server_name": "9a7c6ct.msk5.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -33,12 +45,31 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - george",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - george",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - george",
-        "🇷🇺 俄罗斯 (Russia) 02 - george"
+        "🇷🇺 俄罗斯 (Russia) 02 - george",
+        "🇷🇺 俄罗斯 (Russia) 03 - george",
+        "🇷🇺 俄罗斯 (Russia) 04 - george",
+        "🇷🇺 俄罗斯 (Russia) 05 - george"
       ]
     },
     {
@@ -46,7 +77,10 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - george",
-        "🇷🇺 俄罗斯 (Russia) 02 - george"
+        "🇷🇺 俄罗斯 (Russia) 02 - george",
+        "🇷🇺 俄罗斯 (Russia) 03 - george",
+        "🇷🇺 俄罗斯 (Russia) 04 - george",
+        "🇷🇺 俄罗斯 (Russia) 05 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

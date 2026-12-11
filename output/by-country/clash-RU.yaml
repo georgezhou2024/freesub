@@ -10,8 +10,16 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - george
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 03 - george
   server: 9a7c6ct.msk5.hopnode.icu
   port: 443
   udp: true
@@ -23,7 +31,21 @@ proxies:
     public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
     short-id: 2c88f347d4db6b6c
   servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 04 - george
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+- name: 🇷🇺 俄罗斯 (Russia) 05 - george
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +53,9 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - george
   - 🇷🇺 俄罗斯 (Russia) 02 - george
+  - 🇷🇺 俄罗斯 (Russia) 03 - george
+  - 🇷🇺 俄罗斯 (Russia) 04 - george
+  - 🇷🇺 俄罗斯 (Russia) 05 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +63,8 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - george
   - 🇷🇺 俄罗斯 (Russia) 02 - george
+  - 🇷🇺 俄罗斯 (Russia) 03 - george
+  - 🇷🇺 俄罗斯 (Russia) 04 - george
+  - 🇷🇺 俄罗斯 (Russia) 05 - george
 rules:
 - MATCH,PROXIES
