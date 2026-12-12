@@ -4,16 +4,53 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - george",
-      "server": "47.242.116.137",
-      "server_port": 10612,
-      "method": "aes-256-gcm",
-      "password": "DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8="
+      "server": "8.217.1.203",
+      "server_port": 8443,
+      "uuid": "8b17beac-b143-447d-aa68-14cbb121a602",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38",
+          "short_id": "0bf55f64"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - george",
+      "server": "202.146.222.174",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "202.146.222.174",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - george",
+      "server": "202.146.222.89",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "202.146.222.89",
+        "insecure": true
+      }
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - george",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - george",
       "server": "156.226.168.221",
       "server_port": 35193,
       "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
@@ -33,56 +70,8 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - george",
-      "server": "202.146.222.174",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn-hk-004.fastervpn.world",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - george",
-      "server": "202.146.222.89",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/clashv8",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - george",
-      "server": "202.146.222.54",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn-hk-004.fastervpn.world",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - george",
-      "server": "202.146.222.29",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/wangcai2ð¨ð³",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - george",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - george",
       "server": "hk01.nube.mirrorspeed.com",
       "server_port": 443,
       "uuid": "bc4f0c67-f53b-579f-b555-43fdcc192f00",
@@ -101,70 +90,27 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - george",
-      "server": "87.242.127.127",
-      "server_port": 15297,
-      "uuid": "5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84",
-      "tls": {
-        "enabled": true,
-        "server_name": "it.amplik.net",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 09 - george",
-      "server": "peaceful-lamprey.otter826.click",
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - george",
+      "server": "202.146.222.54",
       "server_port": 443,
-      "password": "UX82473651",
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "peaceful-lamprey.otter826.click",
+        "server_name": "vpn-hk-004.fastervpn.world",
         "insecure": true
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 10 - george",
-      "server": "still-goose.otter826.click",
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - george",
+      "server": "202.146.222.29",
       "server_port": 443,
-      "password": "UX82473651",
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "still-goose.otter826.click",
+        "server_name": "https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d2%b9%d2%af",
         "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 11 - george",
-      "server": "216.236.51.62",
-      "server_port": 1891,
-      "uuid": "b789f9f2-4c24-49f5-8c8d-d023b8777f3f",
-      "tls": {
-        "enabled": true,
-        "server_name": "senflarelink-node-ze0qm5.pages.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/flow=fp=chrome",
-        "headers": {
-          "Host": "senflarelink-node-ze0qm5.pages.dev"
-        }
       }
     },
     {
@@ -178,11 +124,7 @@
         "🇭🇰 中国香港 (Hong Kong) 04 - george",
         "🇭🇰 中国香港 (Hong Kong) 05 - george",
         "🇭🇰 中国香港 (Hong Kong) 06 - george",
-        "🇭🇰 中国香港 (Hong Kong) 07 - george",
-        "🇭🇰 中国香港 (Hong Kong) 08 - george",
-        "🇭🇰 中国香港 (Hong Kong) 09 - george",
-        "🇭🇰 中国香港 (Hong Kong) 10 - george",
-        "🇭🇰 中国香港 (Hong Kong) 11 - george"
+        "🇭🇰 中国香港 (Hong Kong) 07 - george"
       ]
     },
     {
@@ -195,11 +137,7 @@
         "🇭🇰 中国香港 (Hong Kong) 04 - george",
         "🇭🇰 中国香港 (Hong Kong) 05 - george",
         "🇭🇰 中国香港 (Hong Kong) 06 - george",
-        "🇭🇰 中国香港 (Hong Kong) 07 - george",
-        "🇭🇰 中国香港 (Hong Kong) 08 - george",
-        "🇭🇰 中国香港 (Hong Kong) 09 - george",
-        "🇭🇰 中国香港 (Hong Kong) 10 - george",
-        "🇭🇰 中国香港 (Hong Kong) 11 - george"
+        "🇭🇰 中国香港 (Hong Kong) 07 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

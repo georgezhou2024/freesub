@@ -6,40 +6,47 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - george
   server: 5.188.181.201
-  port: 9003
+  port: 9011
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
+  password: M3t2ZEQcMGRWBjRa
 - name: 🇪🇸 西班牙 (Spain) 02 - george
   server: 5.188.181.201
-  port: 9041
+  port: 9042
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+  password: S7KwUu7yBy58S3Ga
 - name: 🇪🇸 西班牙 (Spain) 03 - george
   server: 5.188.181.201
-  port: 9027
+  port: 9005
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
+  password: ZET59LF6DvCC8KVt
 - name: 🇪🇸 西班牙 (Spain) 04 - george
+  server: 5.188.181.201
+  port: 9054
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
+- name: 🇪🇸 西班牙 (Spain) 05 - george
   server: 5.188.181.201
   port: 9019
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: GA9KzeEgvfxNrgmM
-- name: 🇪🇸 西班牙 (Spain) 05 - george
+- name: 🇪🇸 西班牙 (Spain) 06 - george
   server: 108.181.121.178
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 06 - george
+- name: 🇪🇸 西班牙 (Spain) 07 - george
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -50,8 +57,15 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: ios
-- name: 🇪🇸 西班牙 (Spain) 07 - george
+  client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 08 - george
+  server: leviko-es0761.shopingggg.ir
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 (Spain) 09 - george
   server: 46.28.71.247
   port: 443
   udp: true
@@ -63,21 +77,18 @@ proxies:
     public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
     short-id: 0dfc23fe80778c00
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 08 - george
-  server: 108.181.121.170
+  client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 10 - george
+  server: 185.230.53.103
   port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 09 - george
-  server: 5.188.181.201
-  port: 9011
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
+  type: vless
+  uuid: 837ed6e3-e711-0011-b141-26d629470ead
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ru1.venturavpn.club
+  skip-cert-verify: false
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,6 +103,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 07 - george
   - 🇪🇸 西班牙 (Spain) 08 - george
   - 🇪🇸 西班牙 (Spain) 09 - george
+  - 🇪🇸 西班牙 (Spain) 10 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -106,5 +118,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 07 - george
   - 🇪🇸 西班牙 (Spain) 08 - george
   - 🇪🇸 西班牙 (Spain) 09 - george
+  - 🇪🇸 西班牙 (Spain) 10 - george
 rules:
 - MATCH,PROXIES

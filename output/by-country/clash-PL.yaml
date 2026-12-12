@@ -6,67 +6,31 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - george
   server: 217.30.10.44
-  port: 9071
+  port: 9099
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
+  password: 7heRqkPG3hg4UnRm
 - name: 🇵🇱 波兰 (Poland) 02 - george
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 03 - george
   server: 217.30.10.44
   port: 9095
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: N7j3pdTYkKmsy8CR
-- name: 🇵🇱 波兰 (Poland) 04 - george
-  server: 217.30.10.44
-  port: 9099
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 (Poland) 05 - george
-  server: 217.30.10.44
-  port: 9063
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: aQqJbtwFGcCCaeL3
-- name: 🇵🇱 波兰 (Poland) 06 - george
-  server: 217.30.10.44
-  port: 9076
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
-- name: 🇵🇱 波兰 (Poland) 07 - george
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 08 - george
-  server: 144.31.171.20
+- name: 🇵🇱 波兰 (Poland) 03 - george
+  server: 144.31.171.1
   port: 443
   udp: true
   type: vless
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 09 - george
+- name: 🇵🇱 波兰 (Poland) 04 - george
   server: 45.194.66.177
   port: 443
   udp: true
@@ -76,41 +40,20 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 10 - george
-  server: 84.75.64.244
+- name: 🇵🇱 波兰 (Poland) 05 - george
+  server: 150.251.113.34
   port: 443
   udp: true
   type: vless
-  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
-  tls: true
-  reality-opts:
-    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
-    short-id: 3931b14844ada3ca
-  servername: 619d4dt.pl12.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 11 - george
-  server: 144.31.4.91
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: pl2.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 12 - george
-  server: pl3.nihaoschool.space
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 0456b119-77f5-4262-9220-a4ce928de66a
-  sni: pl3.nihaoschool.space
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 13 - george
+    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
+    short-id: 150a627d15154cf2
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 06 - george
   server: 103.112.70.144
   port: 32812
   udp: true
@@ -125,14 +68,40 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 9d0812dacc59
-- name: 🇵🇱 波兰 (Poland) 14 - george
-  server: 151.115.101.142
+- name: 🇵🇱 波兰 (Poland) 07 - george
+  server: pl5.starmy.store
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8
+    short-id: 0f8671ebcdfb3d6b
+  servername: pl5.starmy.store
+  client-fingerprint: edge
+- name: 🇵🇱 波兰 (Poland) 08 - george
+  server: 151.115.101.137
   port: 443
   udp: true
   type: trojan
-  password: PogNeek8Yh2tkoL-SPqroS86LVUMRXj3
+  password: bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w
   sni: static.24ip.me
-  skip-cert-verify: false
+  skip-cert-verify: true
+- name: 🇵🇱 波兰 (Poland) 09 - george
+  server: 82.118.22.161
+  port: 443
+  udp: true
+  type: vless
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -147,11 +116,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07 - george
   - 🇵🇱 波兰 (Poland) 08 - george
   - 🇵🇱 波兰 (Poland) 09 - george
-  - 🇵🇱 波兰 (Poland) 10 - george
-  - 🇵🇱 波兰 (Poland) 11 - george
-  - 🇵🇱 波兰 (Poland) 12 - george
-  - 🇵🇱 波兰 (Poland) 13 - george
-  - 🇵🇱 波兰 (Poland) 14 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -166,10 +130,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07 - george
   - 🇵🇱 波兰 (Poland) 08 - george
   - 🇵🇱 波兰 (Poland) 09 - george
-  - 🇵🇱 波兰 (Poland) 10 - george
-  - 🇵🇱 波兰 (Poland) 11 - george
-  - 🇵🇱 波兰 (Poland) 12 - george
-  - 🇵🇱 波兰 (Poland) 13 - george
-  - 🇵🇱 波兰 (Poland) 14 - george
 rules:
 - MATCH,PROXIES
