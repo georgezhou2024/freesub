@@ -12,11 +12,7 @@
       "tls": {
         "enabled": true,
         "server_name": "myrtle-sound.cdn.cachefleet.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -29,7 +25,7 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
+      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
     },
     {
       "type": "hysteria2",
@@ -46,25 +42,25 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 04 - george",
-      "server": "130.49.189.27",
-      "server_port": 443,
-      "uuid": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
+      "server": "130.49.10.5",
+      "server_port": 8443,
+      "uuid": "00754787-07b0-f4b2-912e-a73ac0adcfb0",
       "tls": {
         "enabled": true,
-        "server_name": "dji.com",
+        "server_name": "www.epson.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0",
-          "short_id": "09487e55"
+          "public_key": "-GbQJg3bnEGEVFjVaRRu01cgF1f0K_maI4d5MWtMb28",
+          "short_id": ""
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "grpc"
+        "service_name": "TunService"
       }
     },
     {

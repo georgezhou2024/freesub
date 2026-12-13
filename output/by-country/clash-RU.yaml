@@ -13,7 +13,6 @@ proxies:
   tls: true
   servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: qq
   network: grpc
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
@@ -23,7 +22,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - george
   server: 103.88.243.142
   port: 11592
@@ -33,20 +32,19 @@ proxies:
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - george
-  server: 130.49.189.27
-  port: 443
+  server: 130.49.10.5
+  port: 8443
   udp: true
   type: vless
-  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
+  uuid: 00754787-07b0-f4b2-912e-a73ac0adcfb0
   tls: true
   reality-opts:
-    public-key: Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0
-    short-id: 09487e55
-  servername: dji.com
-  client-fingerprint: firefox
+    public-key: -GbQJg3bnEGEVFjVaRRu01cgF1f0K_maI4d5MWtMb28
+  servername: www.epson.com
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc
+    grpc-service-name: TunService
 proxy-groups:
 - name: PROXIES
   type: select
