@@ -5,55 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 奥地利 (Austria) 01 - george
-  server: 152.53.1.57
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-- name: 🇦🇹 奥地利 (Austria) 02 - george
   server: 82.110.60.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇹 奥地利 (Austria) 03 - george
-  server: 67.159.17.57
-  port: 443
+- name: 🇦🇹 奥地利 (Austria) 02 - george
+  server: 152.53.1.57
+  port: 8388
   udp: true
-  type: vless
-  uuid: 13e7cd2e-bffd-417e-a517-f843520ee675
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s
-  servername: at01.importmsk.org
-  client-fingerprint: firefox
-- name: 🇦🇹 奥地利 (Austria) 04 - george
-  server: api.mediaroshcha.cc
-  port: 443
-  udp: true
-  type: vless
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  servername: api.donaupfad.top
-  client-fingerprint: firefox
-- name: 🇦🇹 奥地利 (Austria) 05 - george
-  server: leviko-at5939.shopingggg.ir
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,9 +25,6 @@ proxy-groups:
   - AUTO
   - 🇦🇹 奥地利 (Austria) 01 - george
   - 🇦🇹 奥地利 (Austria) 02 - george
-  - 🇦🇹 奥地利 (Austria) 03 - george
-  - 🇦🇹 奥地利 (Austria) 04 - george
-  - 🇦🇹 奥地利 (Austria) 05 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -71,8 +32,5 @@ proxy-groups:
   proxies:
   - 🇦🇹 奥地利 (Austria) 01 - george
   - 🇦🇹 奥地利 (Austria) 02 - george
-  - 🇦🇹 奥地利 (Austria) 03 - george
-  - 🇦🇹 奥地利 (Austria) 04 - george
-  - 🇦🇹 奥地利 (Austria) 05 - george
 rules:
 - MATCH,PROXIES
