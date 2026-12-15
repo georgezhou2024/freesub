@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 - george
-  server: tr.subscriptionservice.ir
-  port: 2089
+- name: 🇺🇦 乌克兰 (Ukraine) 01 - george
+  server: 194.38.23.137
+  port: 51348
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 - george
+  - 🇺🇦 乌克兰 (Ukraine) 01 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 - george
+  - 🇺🇦 乌克兰 (Ukraine) 01 - george
 rules:
 - MATCH,PROXIES
