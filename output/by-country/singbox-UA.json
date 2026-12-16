@@ -20,34 +20,12 @@
       "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     },
     {
-      "type": "vless",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 03 - george",
-      "server": "91.196.162.174",
-      "server_port": 443,
-      "uuid": "c93a0bb7-7afe-41b4-947f-2c3ed1a475b1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl3.omgcloud.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PaV9QKmhmbD8EthYg97mLHe6MKbj1CJprvE_1F3MjgM",
-          "short_id": ""
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇺🇦 乌克兰 (Ukraine) 01 - george",
-        "🇺🇦 乌克兰 (Ukraine) 02 - george",
-        "🇺🇦 乌克兰 (Ukraine) 03 - george"
+        "🇺🇦 乌克兰 (Ukraine) 02 - george"
       ]
     },
     {
@@ -55,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇦 乌克兰 (Ukraine) 01 - george",
-        "🇺🇦 乌克兰 (Ukraine) 02 - george",
-        "🇺🇦 乌克兰 (Ukraine) 03 - george"
+        "🇺🇦 乌克兰 (Ukraine) 02 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
