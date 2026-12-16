@@ -6,54 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 01 - george",
-      "server": "34.243.251.175",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 02 - george",
-      "server": "136.176.66.193",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "SWBJ2eOCrLJkAAA"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 03 - george",
-      "server": "54.247.223.133",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 04 - george",
-      "server": "139.162.132.4",
-      "server_port": 52731,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "yhutugmb7QVs2Q21vak+DNblWKqxqLVo8T6414ZiiSE=:CnO6uvEL/Z7oMo1rnBE26TAPHx8sNgWq6rROeHYoQsA="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 05 - george",
-      "server": "54.77.72.192",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 06 - george",
-      "server": "139.162.132.4",
-      "server_port": 8443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "CnO6uvEL/Z7oMo1rnBE26TAPHx8sNgWq6rROeHYoQsA="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 07 - george",
       "server": "185.176.204.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -61,8 +13,56 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 02 - george",
+      "server": "54.170.182.41",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 03 - george",
+      "server": "52.215.77.131",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 04 - george",
+      "server": "54.247.223.133",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 05 - george",
+      "server": "54.246.13.192",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 06 - george",
+      "server": "18.184.73.95",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 07 - george",
+      "server": "54.217.18.186",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 08 - george",
-      "server": "3.252.189.28",
+      "server": "52.30.25.48",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
@@ -70,78 +70,68 @@
     {
       "type": "shadowsocks",
       "tag": "🇩🇪 德国 (Germany) 09 - george",
-      "server": "3.250.11.235",
+      "server": "15.237.187.247",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 10 - george",
+      "server": "13.40.154.145",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 11 - george",
+      "server": "176.34.148.10",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 10 - george",
+      "tag": "🇩🇪 德国 (Germany) 12 - george",
       "server": "159.195.207.238",
       "server_port": 49313,
       "uuid": "855c7aaa-e7d6-463e-971e-d36032744428"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 11 - george",
-      "server": "78.18.9.17",
-      "server_port": 154,
-      "method": "chacha20-ietf-poly1305",
-      "password": "eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X"
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 12 - george",
-      "server": "216.106.187.170",
-      "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇩🇪 德国 (Germany) 13 - george",
-      "server": "193.108.117.61",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "57.129.113.16",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "NcAXc0UZI6yQJE1p8QmOv8"
     },
     {
       "type": "vmess",
       "tag": "🇩🇪 德国 (Germany) 14 - george",
-      "server": "193.108.119.87",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "178.105.180.142",
+      "server_port": 4443,
+      "uuid": "b99e21ea-def6-4645-ae5b-a304f906f32b",
+      "security": "auto"
     },
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 15 - george",
-      "server": "217.217.222.230",
-      "server_port": 20003,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "server": "89.163.239.238",
+      "server_port": 2053,
+      "uuid": "02974d2b-518f-4f95-91cc-b145b6e4805e",
       "tls": {
         "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "insecure": false
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vZmTxEoOhD-VAACucx2KmzWaKlYyXdkkUUv0RzlDsgo",
+          "short_id": "2fa414c6dd1189db"
+        }
       }
     },
     {
@@ -189,7 +179,7 @@
     {
       "type": "vmess",
       "tag": "🇩🇪 德国 (Germany) 18 - george",
-      "server": "178.208.178.6",
+      "server": "82.153.62.69",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -200,68 +190,8 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 19 - george",
-      "server": "82.153.62.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇩🇪 德国 (Germany) 20 - george",
-      "server": "82.153.62.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 21 - george",
-      "server": "89.163.239.238",
-      "server_port": 2053,
-      "uuid": "02974d2b-518f-4f95-91cc-b145b6e4805e",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vZmTxEoOhD-VAACucx2KmzWaKlYyXdkkUUv0RzlDsgo",
-          "short_id": "2fa414c6dd1189db"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 22 - george",
-      "server": "57.129.41.216",
-      "server_port": 80,
-      "uuid": "7d90f043-ed7f-40c9-ac2f-352987904958",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/",
-        "headers": {
-          "Host": "ov-germany1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 23 - george",
       "server": "151.241.173.79",
       "server_port": 443,
       "uuid": "9be4a83d-3717-418d-a845-e49147cf7d63",
@@ -281,50 +211,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 24 - george",
-      "server": "177.3.216.57",
-      "server_port": 443,
-      "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
-      "flow": "xtls-rprx-vision",
+      "type": "trojan",
+      "tag": "🇩🇪 德国 (Germany) 20 - george",
+      "server": "217.217.222.230",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "tls": {
         "enabled": true,
-        "server_name": "tradingview.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38",
-          "short_id": "8f3c6e2a1b5d4f09"
-        }
+        "server_name": "hk.catxstar.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 25 - george",
-      "server": "31.77.10.49",
-      "server_port": 443,
-      "uuid": "ec602fad-a5af-4b6f-91d0-977bf97b1d2f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.nvidia.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE",
-          "short_id": "b7f1063a40"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 26 - george",
+      "tag": "🇩🇪 德国 (Germany) 21 - george",
       "server": "217.60.30.229",
       "server_port": 443,
       "uuid": "97575569-e2d0-4ddf-9e05-8c13879ae73f",
@@ -345,28 +245,251 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 27 - george",
-      "server": "78.47.57.251",
+      "tag": "🇩🇪 德国 (Germany) 22 - george",
+      "server": "31.76.249.241",
       "server_port": 443,
-      "uuid": "df51af29-7422-4aa7-84ce-6b3a02f06572",
+      "uuid": "99da6992-4484-415b-b46f-6fd93b802bb6",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.asus.com",
+        "server_name": "grr.milas.click",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE",
-          "short_id": "a7eaa85e1caf87f3"
+          "public_key": "pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0",
+          "short_id": "4fa44664f6a566d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 23 - george",
+      "server": "93.152.211.149",
+      "server_port": 443,
+      "uuid": "035751c7-260e-5884-aba8-9f50273e0830",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.uni-goettingen.de",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "kgngbzTtv6RbWXRn8xlSZNkx6HUw-u1wbSXl8VF0ZyA",
+          "short_id": "665d61a5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 24 - george",
+      "server": "194.87.227.156",
+      "server_port": 2053,
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "194.87.227.156",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 25 - george",
+      "server": "216.106.187.170",
+      "server_port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "tls": {
+        "enabled": true,
+        "server_name": "kuruish.org",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 26 - george",
+      "server": "151.241.173.174",
+      "server_port": 443,
+      "uuid": "188d6799-e350-489d-929a-9a598fdf187f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU",
+          "short_id": "e868a1491c7bbafe"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 27 - george",
+      "server": "138.124.61.93",
+      "server_port": 443,
+      "uuid": "fdd16d2f-df34-4c0c-87bc-2e49b5c1de1c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gm4.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "esEeATk4ISYOZHzKEzrUrpw1HKGnrhrC1GTx_OL5zCs",
+          "short_id": ""
         }
       }
     },
     {
       "type": "vmess",
       "tag": "🇩🇪 德国 (Germany) 28 - george",
+      "server": "178.208.178.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 29 - george",
+      "server": "82.153.62.71",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 30 - george",
+      "server": "82.153.62.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 31 - george",
+      "server": "31.58.118.183",
+      "server_port": 443,
+      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
+      "tls": {
+        "enabled": true,
+        "server_name": "dc1.evilnet.lat",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 32 - george",
+      "server": "50.7.88.4",
+      "server_port": 443,
+      "uuid": "bd38d2fe-b680-4441-b33c-0f2d3baa6fb7",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "maptiles-cdn.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 33 - george",
+      "server": "82.153.62.26",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 34 - george",
+      "server": "217.60.190.137",
+      "server_port": 443,
+      "uuid": "b8cd379e-a275-4893-b6ee-4d45f8d36b9d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gm.omgcloud.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 35 - george",
+      "server": "82.118.19.153",
+      "server_port": 443,
+      "uuid": "adcaa148-7c66-4282-a81a-99ec8afa029d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE",
+          "short_id": "670ed9f350bd8ee0"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 36 - george",
       "server": "91.107.169.224",
       "server_port": 80,
       "uuid": "014f8bf6-9221-4f99-838f-4c16ca90334f",
@@ -379,28 +502,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 29 - george",
-      "server": "91.98.98.152",
-      "server_port": 443,
-      "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.asus.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
-          "short_id": "158e0d07275f5969"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 30 - george",
+      "tag": "🇩🇪 德国 (Germany) 37 - george",
       "server": "217.60.30.231",
       "server_port": 443,
       "uuid": "e6542397-e076-430d-b24b-f585d404f4c8",
@@ -421,63 +523,141 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 31 - george",
-      "server": "84.75.64.151",
+      "tag": "🇩🇪 德国 (Germany) 38 - george",
+      "server": "91.98.98.152",
       "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "c3c488t.de27.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg",
-          "short_id": "755b0495328ac861"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇩🇪 德国 (Germany) 32 - george",
-      "server": "217.60.94.247",
-      "server_port": 443,
-      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
-      "tls": {
-        "enabled": true,
-        "server_name": "dc1.evilnet.lat",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 33 - george",
-      "server": "45.88.177.7",
-      "server_port": 443,
-      "uuid": "dbb25679-9f84-4c88-887d-9ce441bc4bbf",
-      "tls": {
-        "enabled": true,
-        "server_name": "assets.sosun4ik.top",
+        "server_name": "www.asus.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY",
-          "short_id": "c8df58dd5062193b"
+          "public_key": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
+          "short_id": "158e0d07275f5969"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-matryoshka-entry-9x4q"
       }
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 34 - george",
+      "tag": "🇩🇪 德国 (Germany) 39 - george",
+      "server": "151.241.173.122",
+      "server_port": 443,
+      "uuid": "61e05716-d2dd-47e0-914e-8d1eb6e7f952",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA",
+          "short_id": "4fc5cca298754087"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 40 - george",
+      "server": "193.108.119.87",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 41 - george",
+      "server": "ov-germany1.09vpn.com",
+      "server_port": 80,
+      "uuid": "7d90f043-ed7f-40c9-ac2f-352987904958",
+      "transport": {
+        "type": "ws",
+        "path": "/vless/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 42 - george",
+      "server": "45.144.53.235",
+      "server_port": 443,
+      "uuid": "3a308c69-233d-4f01-95cb-e9a3e394ee5f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gmb.khinikadze.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 43 - george",
+      "server": "hhhhh.apruxdomain.lol",
+      "server_port": 443,
+      "uuid": "c4512a04-c2db-4996-bcb5-9fab168c348a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "hhhhh.apruxdomain.lol",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "sh1Y8SZ3DlOjWzho6BarJ8xTfBeSTSZnyrlYdl6APFk",
+          "short_id": "3f0f2f4e"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 44 - george",
+      "server": "217.216.246.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 45 - george",
+      "server": "193.108.117.61",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 46 - george",
       "server": "191.217.215.228",
       "server_port": 2096,
       "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
@@ -500,55 +680,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 35 - george",
-      "server": "45.88.177.7",
-      "server_port": 443,
-      "uuid": "c3f4c473-7949-45e8-b2b7-34ef8f26e0f7",
-      "tls": {
-        "enabled": true,
-        "server_name": "assets.sosun4ik.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY",
-          "short_id": "c8df58dd5062193b"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-matryoshka-entry-9x4q"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 36 - george",
-      "server": "31.58.182.10",
-      "server_port": 443,
-      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
-      "tls": {
-        "enabled": true,
-        "server_name": "31-58-182-10.sslip.io",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc",
-          "short_id": "011cbb7196964a86"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 37 - george",
+      "tag": "🇩🇪 德国 (Germany) 47 - george",
       "server": "46.62.152.237",
       "server_port": 8009,
       "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
@@ -564,52 +696,36 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 38 - george",
-      "server": "gm.omgcloud.ru",
-      "server_port": 443,
-      "uuid": "b8cd379e-a275-4893-b6ee-4d45f8d36b9d",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇩🇪 德国 (Germany) 48 - george",
+      "server": "194.87.227.156",
+      "server_port": 2096,
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
       "tls": {
         "enabled": true,
-        "server_name": "gm.omgcloud.ru",
+        "server_name": "st274df.rumedia-cdn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI",
-          "short_id": ""
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cdn/v3/live",
+        "headers": {
+          "Host": "st274df.rumedia-cdn.com"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 39 - george",
-      "server": "leviko-de0815.shopingggg.ir",
-      "server_port": 443,
-      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "yahoo.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-          "short_id": "c39cc7310a"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 40 - george",
+      "tag": "🇩🇪 德国 (Germany) 49 - george",
       "server": "161.104.106.131",
       "server_port": 443,
-      "uuid": "d4aa1277-4763-40ca-9f8e-aac23dd09f34",
+      "uuid": "6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d",
       "tls": {
         "enabled": true,
         "server_name": "brookhaven.moltex.click",
@@ -629,31 +745,31 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 41 - george",
-      "server": "151.241.173.174",
+      "tag": "🇩🇪 德国 (Germany) 50 - george",
+      "server": "82.39.171.12",
       "server_port": 443,
-      "uuid": "188d6799-e350-489d-929a-9a598fdf187f",
+      "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "yahoo.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU",
-          "short_id": "e868a1491c7bbafe"
+          "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+          "short_id": "c39cc7310a"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 42 - george",
+      "tag": "🇩🇪 德国 (Germany) 51 - george",
       "server": "72.56.238.135",
       "server_port": 443,
-      "uuid": "d4aa1277-4763-40ca-9f8e-aac23dd09f34",
+      "uuid": "6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d",
       "tls": {
         "enabled": true,
         "server_name": "cobblestone.merlano.monster",
@@ -673,10 +789,41 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 43 - george",
-      "server": "5.129.253.99",
+      "tag": "🇩🇪 德国 (Germany) 52 - george",
+      "server": "passgertuntls04.passershopir9803.top",
       "server_port": 443,
-      "uuid": "d4aa1277-4763-40ca-9f8e-aac23dd09f34",
+      "uuid": "a049f3d8-e46c-48ce-9dfc-f90aeb2b60a0",
+      "tls": {
+        "enabled": true,
+        "server_name": "passgerdir02.passershopir9803.top",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vr1027",
+        "headers": {
+          "Host": "passgerdir02.passershopir9803.top"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 53 - george",
+      "server": "80.253.251.2",
+      "server_port": 1080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_"
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 54 - george",
+      "server": "vellum.filnex.baby",
+      "server_port": 443,
+      "uuid": "6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d",
       "tls": {
         "enabled": true,
         "server_name": "rookery.moltex.click",
@@ -695,163 +842,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 44 - george",
-      "server": "sandstone.gerqix.online",
-      "server_port": 443,
-      "uuid": "d4aa1277-4763-40ca-9f8e-aac23dd09f34",
-      "tls": {
-        "enabled": true,
-        "server_name": "sandstone.gerqix.online",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "glush.de6.v1"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 45 - george",
-      "server": "london1.herfeishoo20.com",
-      "server_port": 443,
-      "uuid": "05c1e0ae-20b2-497e-b3fb-4ec61d80c005",
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "london1.herfeishoo20.com"
-        }
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇩🇪 德国 (Germany) 46 - george",
-      "server": "188.225.39.176",
-      "server_port": 443,
-      "password": "0xJ5rAQVkpnQxcwec26DWh",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.godotengine.org",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 47 - george",
-      "server": "153.52.85.142",
-      "server_port": 8443,
-      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.oxaeprivett.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc",
-          "short_id": "fbcbe39a1765a63d"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 48 - george",
-      "server": "45.152.167.40",
-      "server_port": 42,
-      "method": "chacha20-ietf-poly1305",
-      "password": "fn4qmSkSUL64wA26yeKRaA"
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 49 - george",
-      "server": "45.144.53.235",
-      "server_port": 443,
-      "uuid": "3a308c69-233d-4f01-95cb-e9a3e394ee5f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gmb.khinikadze.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 50 - george",
-      "server": "18.185.110.115",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 51 - george",
-      "server": "194.87.227.156",
-      "server_port": 2096,
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
-      "tls": {
-        "enabled": true,
-        "server_name": "st274df.rumedia-cdn.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdn/v3/live",
-        "headers": {
-          "Host": "st274df.rumedia-cdn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 52 - george",
-      "server": "95.129.236.54",
-      "server_port": 443,
-      "uuid": "3eb28e94-7137-4597-9cc1-e54481ca1f52",
-      "tls": {
-        "enabled": true,
-        "server_name": "lk.nehtar.online",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/gateway/v1/ws/664a6330e44c11cef47aba817f840caa",
-        "headers": {
-          "Host": "lk.nehtar.online"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇩🇪 德国 (Germany) 53 - george",
+      "tag": "🇩🇪 德国 (Germany) 55 - george",
       "server": "188.225.83.219",
       "server_port": 443,
       "password": "0xJ5rAQVkpnQxcwec26DWh",
@@ -863,14 +855,17 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 54 - george",
-      "server": "104.17.3.81",
+      "tag": "🇩🇪 德国 (Germany) 56 - george",
+      "server": "45.131.4.255",
       "server_port": 2083,
       "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
       "tls": {
         "enabled": true,
         "server_name": "site.check-looks.space",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -878,6 +873,7 @@
       },
       "transport": {
         "type": "ws",
+        "path": "/",
         "headers": {
           "Host": "site.check-looks.space"
         }
@@ -885,114 +881,57 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 55 - george",
-      "server": "194.87.227.156",
-      "server_port": 2053,
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "194.87.227.156",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 56 - george",
-      "server": "31.76.249.241",
+      "tag": "🇩🇪 德国 (Germany) 57 - george",
+      "server": "31.77.10.49",
       "server_port": 443,
-      "uuid": "99da6992-4484-415b-b46f-6fd93b802bb6",
+      "uuid": "ec602fad-a5af-4b6f-91d0-977bf97b1d2f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "grr.milas.click",
+        "server_name": "www.nvidia.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0",
-          "short_id": "4fa44664f6a566d3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 57 - george",
-      "server": "162.159.140.245",
-      "server_port": 2052,
-      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
-      "transport": {
-        "type": "ws",
-        "path": "/rain1226",
-        "headers": {
-          "Host": "eu02.123450908.xyz"
+          "public_key": "Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE",
+          "short_id": "b7f1063a40"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇩🇪 德国 (Germany) 58 - george",
-      "server": "104.25.0.1",
-      "server_port": 2052,
-      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
-      "transport": {
-        "type": "ws",
-        "path": "/rain1226",
-        "headers": {
-          "Host": "eu02.123450908.xyz"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 59 - george",
-      "server": "151.241.173.112",
-      "server_port": 443,
-      "uuid": "1e938e70-de83-4ab3-94dd-7413e5341366",
+      "server": "153.52.85.142",
+      "server_port": 8443,
+      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "www.oxaeprivett.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk",
-          "short_id": "8a8fb1485bee7c6b"
+          "public_key": "8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc",
+          "short_id": "fbcbe39a1765a63d"
         }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 60 - george",
-      "server": "80.253.251.2",
-      "server_port": 1080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 61 - george",
-      "server": "213.202.208.199",
-      "server_port": 5000,
-      "method": "aes-256-gcm",
-      "password": "Y6R9pAtvxxzmGC"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 62 - george",
-      "server": "45.152.167.40",
-      "server_port": 41,
-      "method": "chacha20-ietf-poly1305",
-      "password": "fn4qmSkSUL64wA26yeKRaA"
+      "type": "hysteria2",
+      "tag": "🇩🇪 德国 (Germany) 59 - george",
+      "server": "188.225.39.176",
+      "server_port": 443,
+      "password": "0xJ5rAQVkpnQxcwec26DWh",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.godotengine.org",
+        "insecure": true
+      }
     },
     {
       "type": "selector",
@@ -1057,10 +996,7 @@
         "🇩🇪 德国 (Germany) 56 - george",
         "🇩🇪 德国 (Germany) 57 - george",
         "🇩🇪 德国 (Germany) 58 - george",
-        "🇩🇪 德国 (Germany) 59 - george",
-        "🇩🇪 德国 (Germany) 60 - george",
-        "🇩🇪 德国 (Germany) 61 - george",
-        "🇩🇪 德国 (Germany) 62 - george"
+        "🇩🇪 德国 (Germany) 59 - george"
       ]
     },
     {
@@ -1125,10 +1061,7 @@
         "🇩🇪 德国 (Germany) 56 - george",
         "🇩🇪 德国 (Germany) 57 - george",
         "🇩🇪 德国 (Germany) 58 - george",
-        "🇩🇪 德国 (Germany) 59 - george",
-        "🇩🇪 德国 (Germany) 60 - george",
-        "🇩🇪 德国 (Germany) 61 - george",
-        "🇩🇪 德国 (Germany) 62 - george"
+        "🇩🇪 德国 (Germany) 59 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

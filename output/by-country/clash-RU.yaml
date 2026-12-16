@@ -18,65 +18,18 @@ proxies:
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - george
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - george
-  server: 176.108.240.45
+  server: nd2.efv.me
   port: 443
   udp: true
   type: vless
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  flow: xtls-rprx-vision
+  uuid: 5b8b7a66-9e15-473b-8c67-ac3fa7191808
   tls: true
-  reality-opts:
-    public-key: FH7eGHkZqQDyIlj7IZXUR9YWFPB6g9C-fr9OFxX4lxE
-    short-id: 2d2827cae1afe6fb
-  servername: sbmicro226.grizpliz.am
-  client-fingerprint: qq
-- name: 🇷🇺 俄罗斯 (Russia) 04 - george
-  server: 80.66.79.158
-  port: 443
-  udp: true
-  type: vless
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
-  tls: true
-  reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-  servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 05 - george
-  server: api.14887277.xyz
-  port: 443
-  udp: true
-  type: vless
-  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
-  tls: true
-  servername: bioton-trade.ru
+  servername: nd2.efv.me
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 06 - george
-  server: 178.130.46.77
-  port: 443
-  udp: true
-  type: vless
-  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
-    short-id: a0965d38b04e
-  servername: www.netlify.com
-  client-fingerprint: firefox
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,10 +37,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - george
   - 🇷🇺 俄罗斯 (Russia) 02 - george
-  - 🇷🇺 俄罗斯 (Russia) 03 - george
-  - 🇷🇺 俄罗斯 (Russia) 04 - george
-  - 🇷🇺 俄罗斯 (Russia) 05 - george
-  - 🇷🇺 俄罗斯 (Russia) 06 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,9 +44,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - george
   - 🇷🇺 俄罗斯 (Russia) 02 - george
-  - 🇷🇺 俄罗斯 (Russia) 03 - george
-  - 🇷🇺 俄罗斯 (Russia) 04 - george
-  - 🇷🇺 俄罗斯 (Russia) 05 - george
-  - 🇷🇺 俄罗斯 (Russia) 06 - george
 rules:
 - MATCH,PROXIES
