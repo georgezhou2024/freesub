@@ -7,21 +7,45 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - george",
       "server": "213.183.63.60",
+      "server_port": 9061,
+      "method": "aes-256-cfb",
+      "password": "4R3hUfZ2FHhDmNcP"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - george",
+      "server": "82.22.99.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - george",
+      "server": "213.183.63.60",
+      "server_port": 9066,
+      "method": "aes-256-cfb",
+      "password": "2KUaE2a8NWTvuCZ3"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - george",
+      "server": "213.183.63.60",
       "server_port": 9028,
       "method": "aes-256-cfb",
       "password": "9eeJ2fwnZA5Fxgz8"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - george",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - george",
       "server": "213.183.63.60",
-      "server_port": 9061,
+      "server_port": 9064,
       "method": "aes-256-cfb",
-      "password": "4R3hUfZ2FHhDmNcP"
+      "password": "cp8pRSUAyLhTfVWH"
     },
     {
       "type": "vmess",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - george",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - george",
       "server": "82.22.99.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -39,7 +63,10 @@
         "auto",
         "🇧🇬 保加利亚 (Bulgaria) 01 - george",
         "🇧🇬 保加利亚 (Bulgaria) 02 - george",
-        "🇧🇬 保加利亚 (Bulgaria) 03 - george"
+        "🇧🇬 保加利亚 (Bulgaria) 03 - george",
+        "🇧🇬 保加利亚 (Bulgaria) 04 - george",
+        "🇧🇬 保加利亚 (Bulgaria) 05 - george",
+        "🇧🇬 保加利亚 (Bulgaria) 06 - george"
       ]
     },
     {
@@ -48,7 +75,10 @@
       "outbounds": [
         "🇧🇬 保加利亚 (Bulgaria) 01 - george",
         "🇧🇬 保加利亚 (Bulgaria) 02 - george",
-        "🇧🇬 保加利亚 (Bulgaria) 03 - george"
+        "🇧🇬 保加利亚 (Bulgaria) 03 - george",
+        "🇧🇬 保加利亚 (Bulgaria) 04 - george",
+        "🇧🇬 保加利亚 (Bulgaria) 05 - george",
+        "🇧🇬 保加利亚 (Bulgaria) 06 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
