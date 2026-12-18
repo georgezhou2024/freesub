@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - george",
-      "server": "45.159.13.18",
+      "server": "151.247.88.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,6 +22,22 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 03 - george",
+      "server": "151.247.88.54",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 - george",
+      "server": "45.159.13.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 - george",
       "server": "45.159.13.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -29,7 +45,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 04 - george",
+      "tag": "🇸🇪 瑞典 (Sweden) 06 - george",
       "server": "45.159.13.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -42,48 +58,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 - george",
-      "server": "138.124.86.230",
-      "server_port": 48115,
-      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
+      "tag": "🇸🇪 瑞典 (Sweden) 07 - george",
+      "server": "48.103.230.79",
+      "server_port": 443,
+      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
       "tls": {
         "enabled": true,
-        "server_name": "138-124-86-230.sslip.io",
-        "insecure": false,
+        "server_name": "6d0d3ct.se5.h1clayd.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+          "short_id": "5d790b096b251cd7"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "138-124-86-230-sslip-io"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 06 - george",
-      "server": "151.247.88.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 07 - george",
-      "server": "62.93.166.184",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
@@ -113,24 +103,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 10 - george",
-      "server": "62.93.166.132",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "151.247.88.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -147,29 +129,54 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 12 - george",
-      "server": "138.199.55.246",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "62.93.166.180",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 13 - george",
+      "server": "62.93.166.184",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 13 - george",
+      "tag": "🇸🇪 瑞典 (Sweden) 14 - george",
+      "server": "138.124.86.230",
+      "server_port": 48115,
+      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
+      "tls": {
+        "enabled": true,
+        "server_name": "138-124-86-230.sslip.io",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "138-124-86-230-sslip-io"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 15 - george",
       "server": "62.93.166.155",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -190,8 +197,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 14 - george",
-      "server": "62.93.166.168",
+      "tag": "🇸🇪 瑞典 (Sweden) 16 - george",
+      "server": "62.93.166.132",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -207,6 +214,22 @@
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇸🇪 瑞典 (Sweden) 17 - george",
+      "server": "48.102.166.185",
+      "server_port": 443,
+      "password": "aa1277571258a76e3274aa6bb30e38aa",
+      "tls": {
+        "enabled": true,
+        "server_name": "48.102.166.185",
+        "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "da46afcd70aee39439c6bfdafa387235"
       }
     },
     {
@@ -227,7 +250,10 @@
         "🇸🇪 瑞典 (Sweden) 11 - george",
         "🇸🇪 瑞典 (Sweden) 12 - george",
         "🇸🇪 瑞典 (Sweden) 13 - george",
-        "🇸🇪 瑞典 (Sweden) 14 - george"
+        "🇸🇪 瑞典 (Sweden) 14 - george",
+        "🇸🇪 瑞典 (Sweden) 15 - george",
+        "🇸🇪 瑞典 (Sweden) 16 - george",
+        "🇸🇪 瑞典 (Sweden) 17 - george"
       ]
     },
     {
@@ -247,7 +273,10 @@
         "🇸🇪 瑞典 (Sweden) 11 - george",
         "🇸🇪 瑞典 (Sweden) 12 - george",
         "🇸🇪 瑞典 (Sweden) 13 - george",
-        "🇸🇪 瑞典 (Sweden) 14 - george"
+        "🇸🇪 瑞典 (Sweden) 14 - george",
+        "🇸🇪 瑞典 (Sweden) 15 - george",
+        "🇸🇪 瑞典 (Sweden) 16 - george",
+        "🇸🇪 瑞典 (Sweden) 17 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
