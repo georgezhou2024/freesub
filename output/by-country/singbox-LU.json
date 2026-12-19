@@ -4,17 +4,9 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 01 - george",
-      "server": "92.223.88.176",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - george",
-      "server": "158.173.198.16",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 01 - george",
+      "server": "158.173.198.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -33,9 +25,17 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 02 - george",
+      "server": "92.223.88.176",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 03 - george",
-      "server": "158.173.198.7",
+      "server": "158.173.198.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -56,19 +56,6 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 04 - george",
-      "server": "158.173.198.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - george",
       "server": "158.173.198.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -78,6 +65,14 @@
         "server_name": "xmfhlpy.com",
         "insecure": false
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 05 - george",
+      "server": "158.173.198.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -95,6 +90,19 @@
     {
       "type": "vmess",
       "tag": "🇱🇺 卢森堡 (Luxembourg) 07 - george",
+      "server": "158.173.198.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇺 卢森堡 (Luxembourg) 08 - george",
       "server": "158.173.198.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -116,7 +124,8 @@
         "🇱🇺 卢森堡 (Luxembourg) 04 - george",
         "🇱🇺 卢森堡 (Luxembourg) 05 - george",
         "🇱🇺 卢森堡 (Luxembourg) 06 - george",
-        "🇱🇺 卢森堡 (Luxembourg) 07 - george"
+        "🇱🇺 卢森堡 (Luxembourg) 07 - george",
+        "🇱🇺 卢森堡 (Luxembourg) 08 - george"
       ]
     },
     {
@@ -129,7 +138,8 @@
         "🇱🇺 卢森堡 (Luxembourg) 04 - george",
         "🇱🇺 卢森堡 (Luxembourg) 05 - george",
         "🇱🇺 卢森堡 (Luxembourg) 06 - george",
-        "🇱🇺 卢森堡 (Luxembourg) 07 - george"
+        "🇱🇺 卢森堡 (Luxembourg) 07 - george",
+        "🇱🇺 卢森堡 (Luxembourg) 08 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
