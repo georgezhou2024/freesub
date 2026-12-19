@@ -25,6 +25,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇪 爱尔兰 (Ireland) 03 - george
+  server: 151.245.149.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - george
   server: 149.34.243.244
   port: 1270
   udp: true
@@ -35,7 +48,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 04 - george
+- name: 🇮🇪 爱尔兰 (Ireland) 05 - george
   server: 151.245.149.15
   port: 11371
   udp: true
@@ -55,6 +68,7 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 02 - george
   - 🇮🇪 爱尔兰 (Ireland) 03 - george
   - 🇮🇪 爱尔兰 (Ireland) 04 - george
+  - 🇮🇪 爱尔兰 (Ireland) 05 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +78,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 02 - george
   - 🇮🇪 爱尔兰 (Ireland) 03 - george
   - 🇮🇪 爱尔兰 (Ireland) 04 - george
+  - 🇮🇪 爱尔兰 (Ireland) 05 - george
 rules:
 - MATCH,PROXIES
