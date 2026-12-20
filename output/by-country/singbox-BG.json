@@ -20,8 +20,29 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - george",
+      "server": "82.22.99.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - george",
       "server": "82.22.99.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -34,7 +55,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - george",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - george",
       "server": "82.22.99.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -47,22 +68,21 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - george",
-      "server": "82.22.99.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - george",
+      "server": "p1real5.greewebservices.ir",
+      "server_port": 1270,
+      "uuid": "47cac3ca-595a-4175-b77c-494e7b65fb37",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "play.googleapis.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
+          "short_id": "9b60d3"
         }
       }
     },
@@ -75,7 +95,8 @@
         "🇧🇬 保加利亚 (Bulgaria) 02 - george",
         "🇧🇬 保加利亚 (Bulgaria) 03 - george",
         "🇧🇬 保加利亚 (Bulgaria) 04 - george",
-        "🇧🇬 保加利亚 (Bulgaria) 05 - george"
+        "🇧🇬 保加利亚 (Bulgaria) 05 - george",
+        "🇧🇬 保加利亚 (Bulgaria) 06 - george"
       ]
     },
     {
@@ -86,7 +107,8 @@
         "🇧🇬 保加利亚 (Bulgaria) 02 - george",
         "🇧🇬 保加利亚 (Bulgaria) 03 - george",
         "🇧🇬 保加利亚 (Bulgaria) 04 - george",
-        "🇧🇬 保加利亚 (Bulgaria) 05 - george"
+        "🇧🇬 保加利亚 (Bulgaria) 05 - george",
+        "🇧🇬 保加利亚 (Bulgaria) 06 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
