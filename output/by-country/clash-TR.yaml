@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - george
-  server: 168.222.66.9
+  server: 168.222.66.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇷 土耳其 (Turkey) 02 - george
-  server: 168.222.66.18
+  server: 168.222.66.9
   port: 19999
   udp: true
   type: ss
@@ -45,17 +45,6 @@ proxies:
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: chrome
 - name: 🇹🇷 土耳其 (Turkey) 05 - george
-  server: 168.222.66.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 06 - george
   server: 168.222.66.17
   port: 1270
   udp: true
@@ -66,13 +55,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 07 - george
-  server: 206.1.103.76
-  port: 1080
+- name: 🇹🇷 土耳其 (Turkey) 06 - george
+  server: 168.222.66.15
+  port: 11371
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: wApgECv9idx-VpJcR6PbcQ
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +77,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - george
   - 🇹🇷 土耳其 (Turkey) 05 - george
   - 🇹🇷 土耳其 (Turkey) 06 - george
-  - 🇹🇷 土耳其 (Turkey) 07 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,6 +88,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - george
   - 🇹🇷 土耳其 (Turkey) 05 - george
   - 🇹🇷 土耳其 (Turkey) 06 - george
-  - 🇹🇷 土耳其 (Turkey) 07 - george
 rules:
 - MATCH,PROXIES
