@@ -4,12 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - george",
-      "server": "87.82.61.108",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "87.82.61.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -32,36 +45,12 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
-    },
-    {
-      "type": "trojan",
-      "tag": "🇰🇷 韩国 (South Korea) 05 (家宽) - george",
-      "server": "f01.fzvip1.com",
-      "server_port": 27190,
-      "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - george",
-      "server": "f01.fzvip1.com",
-      "server_port": 27120,
-      "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
+      "type": "vmess",
+      "tag": "🇩🇪 德国 (Germany) 04 (移动家宽) - george",
+      "server": "ot.digistoretg.ir",
+      "server_port": 8989,
+      "uuid": "1e60c56c-43a8-43a0-a0fd-399abcf661c9",
+      "security": "auto"
     },
     {
       "type": "selector",
@@ -71,9 +60,7 @@
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - george",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - george",
         "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george",
-        "🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george",
-        "🇰🇷 韩国 (South Korea) 05 (家宽) - george",
-        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - george"
+        "🇩🇪 德国 (Germany) 04 (移动家宽) - george"
       ]
     },
     {
@@ -83,9 +70,7 @@
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - george",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - george",
         "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george",
-        "🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george",
-        "🇰🇷 韩国 (South Korea) 05 (家宽) - george",
-        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - george"
+        "🇩🇪 德国 (Germany) 04 (移动家宽) - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

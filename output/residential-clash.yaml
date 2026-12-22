@@ -5,12 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
-  server: 87.82.61.108
-  port: 19999
+  server: 87.82.61.106
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇻🇳 越南 (Vietnam) 02 (家宽) - george
   server: 123.31.38.177
   port: 19999
@@ -26,29 +32,14 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george
-  server: trtn.fusetea.ir
-  port: 4050
+- name: 🇩🇪 德国 (Germany) 04 (移动家宽) - george
+  server: ot.digistoretg.ir
+  port: 8989
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
-- name: 🇰🇷 韩国 (South Korea) 05 (家宽) - george
-  server: f01.fzvip1.com
-  port: 27190
-  udp: true
-  type: trojan
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - george
-  server: f01.fzvip1.com
-  port: 27120
-  udp: true
-  type: trojan
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  type: vmess
+  uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,9 +48,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - george
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george
-  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george
-  - 🇰🇷 韩国 (South Korea) 05 (家宽) - george
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - george
+  - 🇩🇪 德国 (Germany) 04 (移动家宽) - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,8 +57,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - george
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george
-  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george
-  - 🇰🇷 韩国 (South Korea) 05 (家宽) - george
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - george
+  - 🇩🇪 德国 (Germany) 04 (移动家宽) - george
 rules:
 - MATCH,PROXIES
