@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 越南 (Vietnam) 01 - george
-  server: 171.244.3.2
+  server: 171.244.3.5
   port: 19999
   udp: true
   type: ss
@@ -18,7 +18,7 @@ proxies:
   type: vless
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 - name: 🇻🇳 越南 (Vietnam) 03 - george
-  server: 171.244.3.5
+  server: 171.244.3.2
   port: 19999
   udp: true
   type: ss

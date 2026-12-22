@@ -35,7 +35,7 @@
     {
       "type": "vmess",
       "tag": "🇳🇿 新西兰 (New Zealand) 04 - george",
-      "server": "151.241.36.6",
+      "server": "151.241.36.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -59,30 +59,9 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇳🇿 新西兰 (New Zealand) 06 - george",
-      "server": "151.241.36.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇳🇿 新西兰 (New Zealand) 07 - george",
-      "server": "151.241.36.15",
+      "tag": "🇳🇿 新西兰 (New Zealand) 06 - george",
+      "server": "151.241.36.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -102,8 +81,7 @@
         "🇳🇿 新西兰 (New Zealand) 03 - george",
         "🇳🇿 新西兰 (New Zealand) 04 - george",
         "🇳🇿 新西兰 (New Zealand) 05 - george",
-        "🇳🇿 新西兰 (New Zealand) 06 - george",
-        "🇳🇿 新西兰 (New Zealand) 07 - george"
+        "🇳🇿 新西兰 (New Zealand) 06 - george"
       ]
     },
     {
@@ -115,8 +93,7 @@
         "🇳🇿 新西兰 (New Zealand) 03 - george",
         "🇳🇿 新西兰 (New Zealand) 04 - george",
         "🇳🇿 新西兰 (New Zealand) 05 - george",
-        "🇳🇿 新西兰 (New Zealand) 06 - george",
-        "🇳🇿 新西兰 (New Zealand) 07 - george"
+        "🇳🇿 新西兰 (New Zealand) 06 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

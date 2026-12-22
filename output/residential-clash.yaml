@@ -18,6 +18,37 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+- name: 🇰🇷 韩国 (South Korea) 05 (家宽) - george
+  server: f01.fzvip1.com
+  port: 27190
+  udp: true
+  type: trojan
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - george
+  server: f01.fzvip1.com
+  port: 27120
+  udp: true
+  type: trojan
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -25,6 +56,10 @@ proxy-groups:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - george
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george
+  - 🇰🇷 韩国 (South Korea) 05 (家宽) - george
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -32,5 +67,9 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
   - 🇻🇳 越南 (Vietnam) 02 (家宽) - george
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george
+  - 🇰🇷 韩国 (South Korea) 05 (家宽) - george
+  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - george
 rules:
 - MATCH,PROXIES

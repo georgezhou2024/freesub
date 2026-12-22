@@ -6,21 +6,22 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - george",
-      "server": "169.40.37.218",
-      "server_port": 25330,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
-      "flow": "xtls-rprx-vision",
+      "server": "172.67.68.132",
+      "server_port": 2083,
+      "uuid": "f72a1c13-8f4d-41f8-b481-4b1f753b1f8f",
       "tls": {
         "enabled": true,
-        "server_name": "35752dr.es1.hopnode.icu",
+        "server_name": "CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev",
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8",
-          "short_id": "d5ecb7f638c7d229"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev"
         }
       }
     },
@@ -43,12 +44,59 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - george",
+      "server": "169.40.37.218",
+      "server_port": 25330,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "35752dr.es1.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8",
+          "short_id": "d5ecb7f638c7d229"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - george",
+      "server": "196.196.149.4",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "tls": {
+        "enabled": true,
+        "server_name": "ec5a2bg.es2.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
+          "short_id": "5bdc33e6167b1475"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbff9296e4c2"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇸🇨 塞舌尔 (Seychelles) 01 - george",
-        "🇸🇨 塞舌尔 (Seychelles) 02 - george"
+        "🇸🇨 塞舌尔 (Seychelles) 02 - george",
+        "🇸🇨 塞舌尔 (Seychelles) 03 - george",
+        "🇸🇨 塞舌尔 (Seychelles) 04 - george"
       ]
     },
     {
@@ -56,7 +104,9 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 塞舌尔 (Seychelles) 01 - george",
-        "🇸🇨 塞舌尔 (Seychelles) 02 - george"
+        "🇸🇨 塞舌尔 (Seychelles) 02 - george",
+        "🇸🇨 塞舌尔 (Seychelles) 03 - george",
+        "🇸🇨 塞舌尔 (Seychelles) 04 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
