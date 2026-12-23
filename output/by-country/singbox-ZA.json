@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 01 - george",
-      "server": "217.217.207.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 02 - george",
       "server": "102.37.156.224",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -21,8 +13,16 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 02 - george",
+      "server": "217.217.207.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 03 - george",
-      "server": "102.209.116.7",
+      "server": "217.217.207.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,7 +30,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 04 - george",
-      "server": "217.217.207.9",
+      "server": "102.209.116.7",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -64,7 +64,7 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 07 - george",
-      "server": "217.217.207.6",
+      "server": "217.217.207.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -77,7 +77,7 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 08 - george",
-      "server": "217.217.207.15",
+      "server": "217.217.207.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -96,7 +96,11 @@
       "tls": {
         "enabled": true,
         "server_name": "www.biliimg.com",
-        "insecure": true
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {

@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - george
-  server: 91.146.124.9
+  server: 152.233.16.130
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇨🇿 捷克 (Czech) 02 - george
-  server: 152.233.16.130
+  server: 91.146.124.9
   port: 19999
   udp: true
   type: ss
@@ -42,14 +42,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇿 捷克 (Czech) 05 - george
-  server: dad711b3142c029c8dafed1a.excloud.fun
-  port: 25002
-  udp: true
-  type: hysteria2
-  password: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  sni: dad711b3142c029c8dafed1a.excloud.fun
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -59,7 +51,6 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 02 - george
   - 🇨🇿 捷克 (Czech) 03 - george
   - 🇨🇿 捷克 (Czech) 04 - george
-  - 🇨🇿 捷克 (Czech) 05 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -69,6 +60,5 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 02 - george
   - 🇨🇿 捷克 (Czech) 03 - george
   - 🇨🇿 捷克 (Czech) 04 - george
-  - 🇨🇿 捷克 (Czech) 05 - george
 rules:
 - MATCH,PROXIES

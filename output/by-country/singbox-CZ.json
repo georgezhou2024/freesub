@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇿 捷克 (Czech) 01 - george",
-      "server": "91.146.124.9",
+      "server": "152.233.16.130",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇿 捷克 (Czech) 02 - george",
-      "server": "152.233.16.130",
+      "server": "91.146.124.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -54,21 +54,6 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇨🇿 捷克 (Czech) 05 - george",
-      "server": "dad711b3142c029c8dafed1a.excloud.fun",
-      "server_port": 25002,
-      "password": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
-      "tls": {
-        "enabled": true,
-        "server_name": "dad711b3142c029c8dafed1a.excloud.fun",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -76,8 +61,7 @@
         "🇨🇿 捷克 (Czech) 01 - george",
         "🇨🇿 捷克 (Czech) 02 - george",
         "🇨🇿 捷克 (Czech) 03 - george",
-        "🇨🇿 捷克 (Czech) 04 - george",
-        "🇨🇿 捷克 (Czech) 05 - george"
+        "🇨🇿 捷克 (Czech) 04 - george"
       ]
     },
     {
@@ -87,8 +71,7 @@
         "🇨🇿 捷克 (Czech) 01 - george",
         "🇨🇿 捷克 (Czech) 02 - george",
         "🇨🇿 捷克 (Czech) 03 - george",
-        "🇨🇿 捷克 (Czech) 04 - george",
-        "🇨🇿 捷克 (Czech) 05 - george"
+        "🇨🇿 捷克 (Czech) 04 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
