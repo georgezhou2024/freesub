@@ -20,8 +20,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇨🇿 捷克 (Czech) 03 - george",
+      "server": "91.146.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 04 - george",
       "server": "91.146.124.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -41,16 +54,18 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇿 捷克 (Czech) 04 - george",
-      "server": "91.146.124.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "hysteria2",
+      "tag": "🇨🇿 捷克 (Czech) 05 - george",
+      "server": "dad711b3142c029c8dafed1a.excloud.fun",
+      "server_port": 25002,
+      "password": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "dad711b3142c029c8dafed1a.excloud.fun",
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
       }
     },
     {
@@ -61,7 +76,8 @@
         "🇨🇿 捷克 (Czech) 01 - george",
         "🇨🇿 捷克 (Czech) 02 - george",
         "🇨🇿 捷克 (Czech) 03 - george",
-        "🇨🇿 捷克 (Czech) 04 - george"
+        "🇨🇿 捷克 (Czech) 04 - george",
+        "🇨🇿 捷克 (Czech) 05 - george"
       ]
     },
     {
@@ -71,7 +87,8 @@
         "🇨🇿 捷克 (Czech) 01 - george",
         "🇨🇿 捷克 (Czech) 02 - george",
         "🇨🇿 捷克 (Czech) 03 - george",
-        "🇨🇿 捷克 (Czech) 04 - george"
+        "🇨🇿 捷克 (Czech) 04 - george",
+        "🇨🇿 捷克 (Czech) 05 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

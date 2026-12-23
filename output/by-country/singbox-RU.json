@@ -4,8 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - george",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
+      "server": "136.234.73.17",
+      "server_port": 4500,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LwWLs3MCnWsNq_rnR6CZFUqXn3goR793"
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - george",
       "server": "84.75.64.108",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -25,16 +41,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
-    },
-    {
       "type": "trojan",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - george",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - george",
       "server": "152.175.12.244",
       "server_port": 55619,
       "password": "ec372a36-5e22-4901-84dc-a1b1f68bcb20",
@@ -51,7 +59,8 @@
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - george",
         "🇷🇺 俄罗斯 (Russia) 02 - george",
-        "🇷🇺 俄罗斯 (Russia) 03 - george"
+        "🇷🇺 俄罗斯 (Russia) 03 - george",
+        "🇷🇺 俄罗斯 (Russia) 04 - george"
       ]
     },
     {
@@ -60,7 +69,8 @@
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - george",
         "🇷🇺 俄罗斯 (Russia) 02 - george",
-        "🇷🇺 俄罗斯 (Russia) 03 - george"
+        "🇷🇺 俄罗斯 (Russia) 03 - george",
+        "🇷🇺 俄罗斯 (Russia) 04 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
