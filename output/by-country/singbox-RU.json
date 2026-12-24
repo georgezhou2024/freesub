@@ -9,11 +9,19 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
+      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
+      "server": "212.193.181.82",
+      "server_port": 1080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Sw80Z1-LNWjbCJ58jMqUQ2wSRy51Qx7g"
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - george",
       "server": "84.75.64.108",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -34,8 +42,31 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - george",
-      "server": "cdn.dobrotogether.fun",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - george",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - george",
+      "server": "91.215.42.128",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
@@ -65,7 +96,9 @@
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - george",
         "🇷🇺 俄罗斯 (Russia) 02 - george",
-        "🇷🇺 俄罗斯 (Russia) 03 - george"
+        "🇷🇺 俄罗斯 (Russia) 03 - george",
+        "🇷🇺 俄罗斯 (Russia) 04 - george",
+        "🇷🇺 俄罗斯 (Russia) 05 - george"
       ]
     },
     {
@@ -74,7 +107,9 @@
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - george",
         "🇷🇺 俄罗斯 (Russia) 02 - george",
-        "🇷🇺 俄罗斯 (Russia) 03 - george"
+        "🇷🇺 俄罗斯 (Russia) 03 - george",
+        "🇷🇺 俄罗斯 (Russia) 04 - george",
+        "🇷🇺 俄罗斯 (Russia) 05 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
