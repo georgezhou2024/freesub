@@ -9,7 +9,7 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
     },
     {
       "type": "vless",
@@ -23,7 +23,7 @@
         "server_name": "bcd707t.es21.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -59,26 +59,13 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - george",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "password": "ec372a36-5e22-4901-84dc-a1b1f68bcb20",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - george",
         "🇷🇺 俄罗斯 (Russia) 02 - george",
-        "🇷🇺 俄罗斯 (Russia) 03 - george",
-        "🇷🇺 俄罗斯 (Russia) 04 - george"
+        "🇷🇺 俄罗斯 (Russia) 03 - george"
       ]
     },
     {
@@ -87,8 +74,7 @@
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - george",
         "🇷🇺 俄罗斯 (Russia) 02 - george",
-        "🇷🇺 俄罗斯 (Russia) 03 - george",
-        "🇷🇺 俄罗斯 (Russia) 04 - george"
+        "🇷🇺 俄罗斯 (Russia) 03 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
