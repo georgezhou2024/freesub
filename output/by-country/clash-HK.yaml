@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - george
-  server: 87.83.171.18
+  server: 151.247.44.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - george
-  server: 151.247.44.18
+  server: 87.83.171.18
   port: 19999
   udp: true
   type: ss
@@ -26,14 +26,47 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - george
-  server: 13.140.198.99
-  port: 7341
+  server: ildefrance2.tofreedom.ru
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: xncV7u7I9d4RH22tGv_cisjitXez8003
+  type: vless
+  uuid: 09525d45-d5e6-5427-acd4-0791462648e2
+  tls: true
+  servername: ildefrance2.tofreedom.ru
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /fr2-ws
+    headers:
+      Host: ildefrance2.tofreedom.ru
 - name: 🇭🇰 中国香港 (Hong Kong) 05 - george
-  server: 151.247.44.16
+  server: 188.164.248.18
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - george
+  server: 87.83.171.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - george
+  server: 151.247.44.7
   port: 52014
   udp: true
   type: vless
@@ -45,28 +78,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - george
-  server: 151.247.44.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - george
-  server: 151.247.44.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 08 - george
   server: 151.247.44.15
   port: 11371
@@ -79,7 +90,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 09 - george
-  server: 151.247.44.17
+  server: 151.247.44.8
   port: 1270
   udp: true
   type: vmess
@@ -90,15 +101,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 10 - george
-  server: 202.146.222.29
+  server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd%ef%bf%bd%ef%bf%bd%ef%bf%bd
+  sni: https://t.me/clashv8\u0001f1e8\u0001f1f3
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 11 - george
-  server: 151.247.44.7
+  server: 151.247.44.16
   port: 52014
   udp: true
   type: vless
@@ -111,15 +122,44 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇭🇰 中国香港 (Hong Kong) 12 - george
-  server: 202.146.222.89
+  server: 151.247.44.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - george
+  server: 204.115.18.151
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
+  sni: hk01.static-s3.org
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - george
+  server: 202.146.222.29
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vk.com%22
+  sni: 202.146.222.29
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - george
-  server: 87.83.171.8
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - george
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: 152.32.254.68
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 16 - george
+  server: 151.247.44.17
   port: 1270
   udp: true
   type: vmess
@@ -129,32 +169,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - george
-  server: 152.32.254.68
-  port: 5010
-  udp: true
-  type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: 127.0.0.1
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- name: 🇭🇰 中国香港 (Hong Kong) 15 - george
-  server: peaceful-lamprey.otter826.click
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 16 - george
-  server: 103.73.67.112
-  port: 8402
-  udp: true
-  type: hysteria2
-  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
-  sni: 103.73.67.112
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

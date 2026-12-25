@@ -10,15 +10,8 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - george
-  server: 212.193.181.82
-  port: 1080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: Sw80Z1-LNWjbCJ58jMqUQ2wSRy51Qx7g
-- name: 🇷🇺 俄罗斯 (Russia) 03 - george
   server: 84.75.64.108
   port: 443
   udp: true
@@ -30,6 +23,19 @@ proxies:
     public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
     short-id: 44c5c40fa91e2b97
   servername: bcd707t.es21.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 03 - george
+  server: 92.243.66.100
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 04 - george
   server: xinnusvpn.duckdns.org
@@ -47,7 +53,7 @@ proxies:
     headers:
       Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 05 - george
-  server: 91.215.42.128
+  server: cdn.dobrotogether.fun
   port: 443
   udp: true
   type: vless
@@ -55,7 +61,6 @@ proxies:
   tls: true
   servername: cdn.dobrotogether.fun
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
