@@ -7,13 +7,21 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - george",
       "server": "217.30.10.44",
-      "server_port": 9006,
+      "server_port": 9099,
       "method": "aes-256-cfb",
-      "password": "FAdUvMJUq5vDgKEq"
+      "password": "7heRqkPG3hg4UnRm"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 02 - george",
+      "server": "217.30.10.44",
+      "server_port": 9095,
+      "method": "aes-256-cfb",
+      "password": "N7j3pdTYkKmsy8CR"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 03 - george",
       "server": "217.30.10.44",
       "server_port": 9063,
       "method": "aes-256-cfb",
@@ -21,35 +29,27 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 03 - george",
-      "server": "217.30.10.44",
-      "server_port": 9062,
-      "method": "aes-256-cfb",
-      "password": "tkhHVxxfM2QErBWe"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 04 - george",
       "server": "217.30.10.44",
-      "server_port": 9099,
+      "server_port": 9052,
       "method": "aes-256-cfb",
-      "password": "7heRqkPG3hg4UnRm"
+      "password": "jt2ekBNc9HuVtm2a"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 05 - george",
-      "server": "217.30.10.44",
-      "server_port": 9071,
-      "method": "aes-256-cfb",
-      "password": "mENfxTFQpRKKh4As"
+      "server": "178.95.224.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 06 - george",
-      "server": "217.30.10.44",
-      "server_port": 9095,
-      "method": "aes-256-cfb",
-      "password": "N7j3pdTYkKmsy8CR"
+      "server": "178.95.224.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -62,55 +62,38 @@
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 08 - george",
-      "server": "178.95.224.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "217.30.10.44",
+      "server_port": 9006,
+      "method": "aes-256-cfb",
+      "password": "FAdUvMJUq5vDgKEq"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 09 - george",
-      "server": "178.95.224.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "217.30.10.44",
+      "server_port": 9071,
+      "method": "aes-256-cfb",
+      "password": "mENfxTFQpRKKh4As"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 10 - george",
-      "server": "146.19.24.188",
-      "server_port": 8447,
-      "uuid": "d21b34d9-59af-42c1-87ed-1086c8f15678",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-mcp-pol.kaneki.cfd",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
+      "server": "217.30.10.44",
+      "server_port": 9062,
+      "method": "aes-256-cfb",
+      "password": "tkhHVxxfM2QErBWe"
     },
     {
       "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 11 - george",
-      "server": "54.37.131.126",
-      "server_port": 80,
-      "uuid": "d6f852a4-7eee-4d79-bca6-824e52193ba1",
+      "server": "178.95.224.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
-        }
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -135,62 +118,8 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇵🇱 波兰 (Poland) 13 - george",
-      "server": "144.31.5.74",
-      "server_port": 443,
-      "uuid": "de84ebc1-b565-4036-8bdd-5e6e3612a516",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gmb2.khinikadze.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 14 - george",
-      "server": "82.41.162.15",
-      "server_port": 443,
-      "uuid": "2fd63417-41cd-49a4-837f-19b897ac218f",
-      "tls": {
-        "enabled": true,
-        "server_name": "1907f0t.pl14.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc",
-          "short_id": "a617e095283c19d1"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 15 - george",
-      "server": "178.95.224.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 16 - george",
       "server": "178.95.224.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -202,34 +131,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 17 - george",
-      "server": "2.27.171.13",
-      "server_port": 443,
-      "uuid": "a560ae32-a2f9-4bcd-b1fc-e8b145c208fe",
-      "tls": {
-        "enabled": true,
-        "server_name": "sweetshop.freeprovider.online",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/track/visits",
-        "headers": {
-          "Host": "sweetshop.freeprovider.online"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 18 - george",
+      "tag": "🇵🇱 波兰 (Poland) 14 - george",
       "server": "84.20.4.84",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -238,6 +141,63 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 15 - george",
+      "server": "82.24.154.10",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "c739cet.pl6.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
+          "short_id": "4fe1be6dc5eb3a59"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇱 波兰 (Poland) 16 - george",
+      "server": "54.37.131.126",
+      "server_port": 80,
+      "uuid": "d6f852a4-7eee-4d79-bca6-824e52193ba1",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 17 - george",
+      "server": "app-sh-1.worlds-aii-agents.com",
+      "server_port": 443,
+      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "assets-sh-1.worlds-aii-agents.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8",
+          "short_id": "546e8403f5ba85cc"
+        }
       }
     },
     {
@@ -261,8 +221,7 @@
         "🇵🇱 波兰 (Poland) 14 - george",
         "🇵🇱 波兰 (Poland) 15 - george",
         "🇵🇱 波兰 (Poland) 16 - george",
-        "🇵🇱 波兰 (Poland) 17 - george",
-        "🇵🇱 波兰 (Poland) 18 - george"
+        "🇵🇱 波兰 (Poland) 17 - george"
       ]
     },
     {
@@ -285,8 +244,7 @@
         "🇵🇱 波兰 (Poland) 14 - george",
         "🇵🇱 波兰 (Poland) 15 - george",
         "🇵🇱 波兰 (Poland) 16 - george",
-        "🇵🇱 波兰 (Poland) 17 - george",
-        "🇵🇱 波兰 (Poland) 18 - george"
+        "🇵🇱 波兰 (Poland) 17 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

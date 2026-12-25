@@ -1,0 +1,28 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇷 IR 01 - george
+  server: 94.182.147.250
+  port: 63288
+  udp: true
+  type: vmess
+  uuid: 84934594-96c1-4b0e-b81c-fe06a613ecce
+  alterId: 0
+  cipher: auto
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇷 IR 01 - george
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇷 IR 01 - george
+rules:
+- MATCH,PROXIES

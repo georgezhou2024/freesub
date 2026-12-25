@@ -54,78 +54,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 05 - george",
-      "server": "168.222.66.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 06 - george",
-      "server": "168.222.66.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 07 - george",
-      "server": "162.159.249.219",
-      "server_port": 443,
-      "uuid": "b538377e-c372-414d-bd02-becfed21852f",
-      "tls": {
-        "enabled": true,
-        "server_name": "shazam.wbciran.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/trn7TJz",
-        "headers": {
-          "Host": "shazam.wbciran.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 08 - george",
-      "server": "TR.SwagVip.sbs",
-      "server_port": 11652,
-      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "SwagMeli",
-        "headers": {
-          "Host": "SwagMeli"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -133,11 +61,7 @@
         "🇹🇷 土耳其 (Turkey) 01 - george",
         "🇹🇷 土耳其 (Turkey) 02 - george",
         "🇹🇷 土耳其 (Turkey) 03 - george",
-        "🇹🇷 土耳其 (Turkey) 04 - george",
-        "🇹🇷 土耳其 (Turkey) 05 - george",
-        "🇹🇷 土耳其 (Turkey) 06 - george",
-        "🇹🇷 土耳其 (Turkey) 07 - george",
-        "🇹🇷 土耳其 (Turkey) 08 - george"
+        "🇹🇷 土耳其 (Turkey) 04 - george"
       ]
     },
     {
@@ -147,11 +71,7 @@
         "🇹🇷 土耳其 (Turkey) 01 - george",
         "🇹🇷 土耳其 (Turkey) 02 - george",
         "🇹🇷 土耳其 (Turkey) 03 - george",
-        "🇹🇷 土耳其 (Turkey) 04 - george",
-        "🇹🇷 土耳其 (Turkey) 05 - george",
-        "🇹🇷 土耳其 (Turkey) 06 - george",
-        "🇹🇷 土耳其 (Turkey) 07 - george",
-        "🇹🇷 土耳其 (Turkey) 08 - george"
+        "🇹🇷 土耳其 (Turkey) 04 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

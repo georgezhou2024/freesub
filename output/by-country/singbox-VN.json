@@ -4,27 +4,19 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 01 - george",
-      "server": "171.244.3.5",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇻🇳 越南 (Vietnam) 02 - george",
+      "tag": "🇻🇳 越南 (Vietnam) 01 - george",
       "server": "150.95.109.109",
       "server_port": 2086,
       "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 03 - george",
-      "server": "171.244.3.121",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "tag": "🇻🇳 越南 (Vietnam) 02 - george",
+      "server": "e.node001.download",
+      "server_port": 42824,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aqfNMqGyxRTHwXOy"
     },
     {
       "type": "selector",
@@ -32,8 +24,7 @@
       "outbounds": [
         "auto",
         "🇻🇳 越南 (Vietnam) 01 - george",
-        "🇻🇳 越南 (Vietnam) 02 - george",
-        "🇻🇳 越南 (Vietnam) 03 - george"
+        "🇻🇳 越南 (Vietnam) 02 - george"
       ]
     },
     {
@@ -41,8 +32,7 @@
       "tag": "auto",
       "outbounds": [
         "🇻🇳 越南 (Vietnam) 01 - george",
-        "🇻🇳 越南 (Vietnam) 02 - george",
-        "🇻🇳 越南 (Vietnam) 03 - george"
+        "🇻🇳 越南 (Vietnam) 02 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

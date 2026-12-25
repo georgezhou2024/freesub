@@ -6,14 +6,22 @@
     {
       "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - george",
+      "server": "45.15.154.100",
+      "server_port": 1080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "3JB1e7vkb4z393LDm7vhOhBjdkeodIxH"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
+      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - george",
       "server": "84.75.64.108",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -34,28 +42,59 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - george",
-      "server": "92.243.66.100",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - george",
+      "server": "91.215.42.128",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
+      "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "9a7c6ct.msk5.hopnode.icu",
+        "server_name": "cdn.dobrotogether.fun",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-          "short_id": "2c88f347d4db6b6c"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.dobrotogether.fun"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - george",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - george",
+      "server": "91.215.42.128",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.dobrotogether.fun",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.dobrotogether.fun"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - george",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -78,20 +117,20 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - george",
-      "server": "cdn.dobrotogether.fun",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - george",
+      "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
+        "server_name": "cdn.playremote.stream",
         "insecure": false
       },
       "transport": {
         "type": "ws",
         "path": "/session-ws",
         "headers": {
-          "Host": "cdn.dobrotogether.fun"
+          "Host": "cdn.playremote.stream"
         }
       }
     },
@@ -104,7 +143,9 @@
         "🇷🇺 俄罗斯 (Russia) 02 - george",
         "🇷🇺 俄罗斯 (Russia) 03 - george",
         "🇷🇺 俄罗斯 (Russia) 04 - george",
-        "🇷🇺 俄罗斯 (Russia) 05 - george"
+        "🇷🇺 俄罗斯 (Russia) 05 - george",
+        "🇷🇺 俄罗斯 (Russia) 06 - george",
+        "🇷🇺 俄罗斯 (Russia) 07 - george"
       ]
     },
     {
@@ -115,7 +156,9 @@
         "🇷🇺 俄罗斯 (Russia) 02 - george",
         "🇷🇺 俄罗斯 (Russia) 03 - george",
         "🇷🇺 俄罗斯 (Russia) 04 - george",
-        "🇷🇺 俄罗斯 (Russia) 05 - george"
+        "🇷🇺 俄罗斯 (Russia) 05 - george",
+        "🇷🇺 俄罗斯 (Russia) 06 - george",
+        "🇷🇺 俄罗斯 (Russia) 07 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
