@@ -5,25 +5,28 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🇮🇷 IR 01 - george",
-      "server": "94.182.147.250",
-      "server_port": 63288,
-      "uuid": "84934594-96c1-4b0e-b81c-fe06a613ecce",
-      "security": "auto"
+      "tag": "🇨🇳 CN 01 - george",
+      "server": "120.48.133.162",
+      "server_port": 10086,
+      "uuid": "6ff08aee-7083-4ba1-a454-4555cde8dc18",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - george"
+        "🇨🇳 CN 01 - george"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - george"
+        "🇨🇳 CN 01 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

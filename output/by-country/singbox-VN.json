@@ -11,28 +11,18 @@
       "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 02 - george",
-      "server": "e.node001.download",
-      "server_port": 42824,
-      "method": "chacha20-ietf-poly1305",
-      "password": "aqfNMqGyxRTHwXOy"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 (Vietnam) 01 - george",
-        "🇻🇳 越南 (Vietnam) 02 - george"
+        "🇻🇳 越南 (Vietnam) 01 - george"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 (Vietnam) 01 - george",
-        "🇻🇳 越南 (Vietnam) 02 - george"
+        "🇻🇳 越南 (Vietnam) 01 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
