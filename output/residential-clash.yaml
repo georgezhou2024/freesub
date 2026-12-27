@@ -4,7 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - george
+- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
+  server: 87.82.61.108
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 02 (家宽) - george
   server: 126.25.69.241
   port: 2082
   udp: true
@@ -15,60 +22,21 @@ proxies:
   network: ws
   ws-opts:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-- name: 🇬🇧 英国 (United Kingdom) 02 (家宽) - george
-  server: 87.82.61.106
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇻🇳 越南 (Vietnam) 03 (家宽) - george
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george
-  server: 206.1.96.242
-  port: 4050
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
-- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
+    headers:
+      Host: www.bing.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - george
-  - 🇬🇧 英国 (United Kingdom) 02 (家宽) - george
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - george
-  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
+  - 🇯🇵 日本 (Japan) 02 (家宽) - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - george
-  - 🇬🇧 英国 (United Kingdom) 02 (家宽) - george
-  - 🇻🇳 越南 (Vietnam) 03 (家宽) - george
-  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - george
-  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
+  - 🇯🇵 日本 (Japan) 02 (家宽) - george
 rules:
 - MATCH,PROXIES

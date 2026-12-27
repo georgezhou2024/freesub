@@ -41,21 +41,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - george",
-      "server": "168.222.66.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 05 - george",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - george",
       "server": "168.222.66.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -75,28 +62,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 06 - george",
-      "server": "bg.puflino.com",
-      "server_port": 443,
-      "uuid": "a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9",
-      "tls": {
-        "enabled": true,
-        "server_name": "bg.guildharbor.net",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 07 - george",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - george",
       "server": "168.222.66.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -108,30 +75,25 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 08 - george",
-      "server": "104.17.148.22",
-      "server_port": 8443,
-      "uuid": "06f8e342-d637-490e-9cb4-f47e2a53563e",
+      "type": "vmess",
+      "tag": "🇹🇷 土耳其 (Turkey) 06 - george",
+      "server": "168.222.66.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "tr63.msi-tech.ir",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "tr63.msi-tech.ir"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 07 - george",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "0tOUnml_H3lHtCC4DUt6FQIt4V3aU452"
     },
     {
       "type": "selector",
@@ -144,8 +106,7 @@
         "🇹🇷 土耳其 (Turkey) 04 - george",
         "🇹🇷 土耳其 (Turkey) 05 - george",
         "🇹🇷 土耳其 (Turkey) 06 - george",
-        "🇹🇷 土耳其 (Turkey) 07 - george",
-        "🇹🇷 土耳其 (Turkey) 08 - george"
+        "🇹🇷 土耳其 (Turkey) 07 - george"
       ]
     },
     {
@@ -158,8 +119,7 @@
         "🇹🇷 土耳其 (Turkey) 04 - george",
         "🇹🇷 土耳其 (Turkey) 05 - george",
         "🇹🇷 土耳其 (Turkey) 06 - george",
-        "🇹🇷 土耳其 (Turkey) 07 - george",
-        "🇹🇷 土耳其 (Turkey) 08 - george"
+        "🇹🇷 土耳其 (Turkey) 07 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

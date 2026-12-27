@@ -32,17 +32,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇷 土耳其 (Turkey) 04 - george
-  server: 168.222.66.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 05 - george
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -55,17 +44,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 06 - george
-  server: bg.puflino.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
-  tls: true
-  servername: bg.guildharbor.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇹🇷 土耳其 (Turkey) 07 - george
+- name: 🇹🇷 土耳其 (Turkey) 05 - george
   server: 168.222.66.17
   port: 1270
   udp: true
@@ -76,21 +55,24 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 08 - george
-  server: 104.17.148.22
-  port: 8443
+- name: 🇹🇷 土耳其 (Turkey) 06 - george
+  server: 168.222.66.15
+  port: 11371
   udp: true
-  type: vless
-  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: tr63.msi-tech.ir
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tr63.msi-tech.ir
+- name: 🇹🇷 土耳其 (Turkey) 07 - george
+  server: trtn.fusetea.ir
+  port: 4050
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 0tOUnml_H3lHtCC4DUt6FQIt4V3aU452
 proxy-groups:
 - name: PROXIES
   type: select
@@ -103,7 +85,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - george
   - 🇹🇷 土耳其 (Turkey) 06 - george
   - 🇹🇷 土耳其 (Turkey) 07 - george
-  - 🇹🇷 土耳其 (Turkey) 08 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -116,6 +97,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 05 - george
   - 🇹🇷 土耳其 (Turkey) 06 - george
   - 🇹🇷 土耳其 (Turkey) 07 - george
-  - 🇹🇷 土耳其 (Turkey) 08 - george
 rules:
 - MATCH,PROXIES
