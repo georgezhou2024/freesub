@@ -30,17 +30,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 04 - george
-  server: 38.17.65.162
-  port: 443
+  server: 168.222.66.17
+  port: 1270
   udp: true
-  type: vless
-  uuid: 4be71a5d-e218-4eff-9c03-314744957519
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
-  servername: tr01.importmsk.org
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 05 - george
   server: 168.222.66.16
   port: 52014
@@ -55,24 +54,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇷 土耳其 (Turkey) 06 - george
-  server: 206.1.96.242
-  port: 4050
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
-- name: 🇹🇷 土耳其 (Turkey) 07 - george
-  server: 168.222.66.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 08 - george
   server: 168.222.66.7
   port: 52014
   udp: true
@@ -96,8 +77,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - george
   - 🇹🇷 土耳其 (Turkey) 05 - george
   - 🇹🇷 土耳其 (Turkey) 06 - george
-  - 🇹🇷 土耳其 (Turkey) 07 - george
-  - 🇹🇷 土耳其 (Turkey) 08 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -109,7 +88,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - george
   - 🇹🇷 土耳其 (Turkey) 05 - george
   - 🇹🇷 土耳其 (Turkey) 06 - george
-  - 🇹🇷 土耳其 (Turkey) 07 - george
-  - 🇹🇷 土耳其 (Turkey) 08 - george
 rules:
 - MATCH,PROXIES
