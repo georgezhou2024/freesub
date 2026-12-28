@@ -5,6 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - george
+  server: 88.218.44.9
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c
+  tls: true
+  reality-opts:
+    public-key: Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8
+  servername: www.epson.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: TunService
+- name: 🇷🇺 俄罗斯 (Russia) 02 - george
+  server: 136.176.124.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇺 俄罗斯 (Russia) 03 - george
   server: 136.176.124.7
   port: 52014
   udp: true
@@ -16,36 +37,73 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
-- name: 🇷🇺 俄罗斯 (Russia) 02 - george
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 04 - george
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - george
-  server: 136.176.124.9
-  port: 19999
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+- name: 🇷🇺 俄罗斯 (Russia) 05 - george
+  server: 136.176.124.8
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇷🇺 俄罗斯 (Russia) 04 - george
-  server: 91.215.42.128
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 06 - george
+  server: 194.26.229.207
+  port: 2200
+  udp: true
+  type: vless
+  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+  network: ws
+  ws-opts:
+    path: /v1
+    headers:
+      Host: rzd.ru
+- name: 🇷🇺 俄罗斯 (Russia) 07 - george
+  server: cdn.playremote.stream
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: cdn.dobrotogether.fun
+  servername: cdn.playremote.stream
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
     headers:
-      Host: cdn.dobrotogether.fun
+      Host: cdn.playremote.stream
+- name: 🇷🇺 俄罗斯 (Russia) 08 - george
+  server: 5.42.106.78
+  port: 10443
+  udp: true
+  type: vless
+  uuid: 8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mart.de-popular-cars.bar
+  skip-cert-verify: false
+  client-fingerprint: safari
+- name: 🇷🇺 俄罗斯 (Russia) 09 - george
+  server: russia-tcp.h1.vpnprime.ru
+  port: 443
+  udp: true
+  type: vless
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  tls: true
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +113,11 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - george
   - 🇷🇺 俄罗斯 (Russia) 03 - george
   - 🇷🇺 俄罗斯 (Russia) 04 - george
+  - 🇷🇺 俄罗斯 (Russia) 05 - george
+  - 🇷🇺 俄罗斯 (Russia) 06 - george
+  - 🇷🇺 俄罗斯 (Russia) 07 - george
+  - 🇷🇺 俄罗斯 (Russia) 08 - george
+  - 🇷🇺 俄罗斯 (Russia) 09 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,5 +127,10 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - george
   - 🇷🇺 俄罗斯 (Russia) 03 - george
   - 🇷🇺 俄罗斯 (Russia) 04 - george
+  - 🇷🇺 俄罗斯 (Russia) 05 - george
+  - 🇷🇺 俄罗斯 (Russia) 06 - george
+  - 🇷🇺 俄罗斯 (Russia) 07 - george
+  - 🇷🇺 俄罗斯 (Russia) 08 - george
+  - 🇷🇺 俄罗斯 (Russia) 09 - george
 rules:
 - MATCH,PROXIES

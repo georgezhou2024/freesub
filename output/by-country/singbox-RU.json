@@ -6,6 +6,38 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - george",
+      "server": "88.218.44.9",
+      "server_port": 8443,
+      "uuid": "b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.epson.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8",
+          "short_id": ""
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "TunService"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
+      "server": "136.176.124.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - george",
       "server": "136.176.124.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -15,7 +47,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -26,43 +58,96 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - george",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - george",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
+      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - george",
-      "server": "136.176.124.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - george",
+      "server": "136.176.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - george",
-      "server": "91.215.42.128",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - george",
+      "server": "194.26.229.207",
+      "server_port": 2200,
+      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
+      "transport": {
+        "type": "ws",
+        "path": "/v1",
+        "headers": {
+          "Host": "rzd.ru"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - george",
+      "server": "cdn.playremote.stream",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "cdn.playremote.stream",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
         "path": "/session-ws",
         "headers": {
-          "Host": "cdn.dobrotogether.fun"
+          "Host": "cdn.playremote.stream"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - george",
+      "server": "5.42.106.78",
+      "server_port": 10443,
+      "uuid": "8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mart.de-popular-cars.bar",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - george",
+      "server": "russia-tcp.h1.vpnprime.ru",
+      "server_port": 443,
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
+      "tls": {
+        "enabled": true,
+        "server_name": "90ac46t.msk1.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
+          "short_id": "ec25ece1e3a2ca63"
         }
       }
     },
@@ -74,7 +159,12 @@
         "🇷🇺 俄罗斯 (Russia) 01 - george",
         "🇷🇺 俄罗斯 (Russia) 02 - george",
         "🇷🇺 俄罗斯 (Russia) 03 - george",
-        "🇷🇺 俄罗斯 (Russia) 04 - george"
+        "🇷🇺 俄罗斯 (Russia) 04 - george",
+        "🇷🇺 俄罗斯 (Russia) 05 - george",
+        "🇷🇺 俄罗斯 (Russia) 06 - george",
+        "🇷🇺 俄罗斯 (Russia) 07 - george",
+        "🇷🇺 俄罗斯 (Russia) 08 - george",
+        "🇷🇺 俄罗斯 (Russia) 09 - george"
       ]
     },
     {
@@ -84,7 +174,12 @@
         "🇷🇺 俄罗斯 (Russia) 01 - george",
         "🇷🇺 俄罗斯 (Russia) 02 - george",
         "🇷🇺 俄罗斯 (Russia) 03 - george",
-        "🇷🇺 俄罗斯 (Russia) 04 - george"
+        "🇷🇺 俄罗斯 (Russia) 04 - george",
+        "🇷🇺 俄罗斯 (Russia) 05 - george",
+        "🇷🇺 俄罗斯 (Russia) 06 - george",
+        "🇷🇺 俄罗斯 (Russia) 07 - george",
+        "🇷🇺 俄罗斯 (Russia) 08 - george",
+        "🇷🇺 俄罗斯 (Russia) 09 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

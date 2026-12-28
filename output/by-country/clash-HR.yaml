@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 克罗地亚 (Croatia) 01 - george
-  server: 82.47.142.9
+  server: 79.127.144.65
   port: 19999
   udp: true
   type: ss
@@ -19,8 +19,15 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇷 克罗地亚 (Croatia) 03 - george
-  server: 82.47.142.8
-  port: 1270
+  server: 82.47.142.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇭🇷 克罗地亚 (Croatia) 04 - george
+  server: 82.47.142.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -29,7 +36,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇷 克罗地亚 (Croatia) 04 - george
+- name: 🇭🇷 克罗地亚 (Croatia) 05 - george
   server: 82.47.142.7
   port: 52014
   udp: true
@@ -42,7 +49,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇷 克罗地亚 (Croatia) 05 - george
+- name: 🇭🇷 克罗地亚 (Croatia) 06 - george
+  server: 82.47.142.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇷 克罗地亚 (Croatia) 07 - george
   server: 82.47.142.16
   port: 52014
   udp: true
@@ -54,26 +72,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇷 克罗地亚 (Croatia) 06 - george
-  server: 23.80.89.75
-  port: 2443
-  udp: true
-  type: hysteria2
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: la7.freeguard.org
-  skip-cert-verify: false
-- name: 🇭🇷 克罗地亚 (Croatia) 07 - george
-  server: 82.47.142.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: random
 - name: 🇭🇷 克罗地亚 (Croatia) 08 - george
   server: 82.47.142.17
   port: 1270
@@ -85,13 +84,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇷 克罗地亚 (Croatia) 09 - george
-  server: 79.127.144.65
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,7 +97,6 @@ proxy-groups:
   - 🇭🇷 克罗地亚 (Croatia) 06 - george
   - 🇭🇷 克罗地亚 (Croatia) 07 - george
   - 🇭🇷 克罗地亚 (Croatia) 08 - george
-  - 🇭🇷 克罗地亚 (Croatia) 09 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -119,6 +110,5 @@ proxy-groups:
   - 🇭🇷 克罗地亚 (Croatia) 06 - george
   - 🇭🇷 克罗地亚 (Croatia) 07 - george
   - 🇭🇷 克罗地亚 (Croatia) 08 - george
-  - 🇭🇷 克罗地亚 (Croatia) 09 - george
 rules:
 - MATCH,PROXIES
