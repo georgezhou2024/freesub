@@ -25,20 +25,53 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇵🇹 葡萄牙 (Portugal) 03 - george
-  server: 185.222.203.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇹 葡萄牙 (Portugal) 04 - george
   server: 185.222.203.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇹 葡萄牙 (Portugal) 04 - george
+  server: 185.222.203.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇹 葡萄牙 (Portugal) 05 - george
+  server: 185.222.203.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇹 葡萄牙 (Portugal) 06 - george
+  server: 185.222.203.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇹 葡萄牙 (Portugal) 07 - george
+  server: 185.222.203.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇹 葡萄牙 (Portugal) 08 - george
   server: 185.222.203.7
   port: 52014
   udp: true
@@ -51,50 +84,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇵🇹 葡萄牙 (Portugal) 06 - george
-  server: 185.222.203.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 (Portugal) 07 - george
-  server: 185.222.203.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇹 葡萄牙 (Portugal) 08 - george
-  server: 85.234.66.107
-  port: 443
-  udp: true
-  type: vless
-  uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
-  flow: xtls-rprx-vision
-  tls: true
-  servername: app.mdmmedia.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇵🇹 葡萄牙 (Portugal) 09 - george
-  server: 185.222.203.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -108,7 +97,6 @@ proxy-groups:
   - 🇵🇹 葡萄牙 (Portugal) 06 - george
   - 🇵🇹 葡萄牙 (Portugal) 07 - george
   - 🇵🇹 葡萄牙 (Portugal) 08 - george
-  - 🇵🇹 葡萄牙 (Portugal) 09 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -122,6 +110,5 @@ proxy-groups:
   - 🇵🇹 葡萄牙 (Portugal) 06 - george
   - 🇵🇹 葡萄牙 (Portugal) 07 - george
   - 🇵🇹 葡萄牙 (Portugal) 08 - george
-  - 🇵🇹 葡萄牙 (Portugal) 09 - george
 rules:
 - MATCH,PROXIES

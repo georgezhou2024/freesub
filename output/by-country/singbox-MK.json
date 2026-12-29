@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇳🇬 尼日利亚 (Nigeria) 01 (家宽) R63 - george",
-      "server": "41.73.0.100",
-      "server_port": 30002,
-      "uuid": "593e6509-248a-4d3f-920d-a6bdd4392578",
+      "tag": "🇲🇰 MK 01 - george",
+      "server": "94.183.234.245",
+      "server_port": 443,
+      "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.microsoft.com",
+        "server_name": "www.bing.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk",
-          "short_id": "aa54ec35c3f0edd3"
+          "public_key": "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc",
+          "short_id": "7f1e29593aa94ad1"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇬 尼日利亚 (Nigeria) 01 (家宽) R63 - george"
+        "🇲🇰 MK 01 - george"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇬 尼日利亚 (Nigeria) 01 (家宽) R63 - george"
+        "🇲🇰 MK 01 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
