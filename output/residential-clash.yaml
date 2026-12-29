@@ -11,45 +11,14 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 02 (家宽) - george
-  server: 126.25.69.241
-  port: 2082
-  udp: true
-  type: vmess
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - george
-  server: 103.225.22.54
-  port: 56780
-  udp: true
-  type: vmess
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    headers:
-      Host: www.bing.com
-- name: 🇻🇳 越南 (Vietnam) 04 (家宽) - george
-  server: 123.31.38.177
-  port: 19999
+- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - george
+  server: trtn.fusetea.ir
+  port: 4050
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇻🇳 越南 (Vietnam) 05 (家宽) - george
-  server: 171.244.33.127
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - george
+  cipher: chacha20-ietf-poly1305
+  password: 0tOUnml_H3lHtCC4DUt6FQIt4V3aU452
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -57,27 +26,51 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
+- name: 🇵🇱 波兰 (Poland) 04 (移动家宽) - george
+  server: 91.108.249.147
+  port: 8080
+  udp: true
+  type: vless
+  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
+    short-id: 4cc13b9ea2272f0e
+  servername: igra.njservice.ru
+  client-fingerprint: chrome
+- name: 🇳🇬 尼日利亚 (Nigeria) 05 (家宽) R63 - george
+  server: 41.73.0.100
+  port: 30002
+  udp: true
+  type: vless
+  uuid: 593e6509-248a-4d3f-920d-a6bdd4392578
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk
+    short-id: aa54ec35c3f0edd3
+  servername: www.microsoft.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
-  - 🇯🇵 日本 (Japan) 02 (家宽) - george
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - george
-  - 🇻🇳 越南 (Vietnam) 04 (家宽) - george
-  - 🇻🇳 越南 (Vietnam) 05 (家宽) - george
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - george
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - george
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george
+  - 🇵🇱 波兰 (Poland) 04 (移动家宽) - george
+  - 🇳🇬 尼日利亚 (Nigeria) 05 (家宽) R63 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - george
-  - 🇯🇵 日本 (Japan) 02 (家宽) - george
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - george
-  - 🇻🇳 越南 (Vietnam) 04 (家宽) - george
-  - 🇻🇳 越南 (Vietnam) 05 (家宽) - george
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - george
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - george
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - george
+  - 🇵🇱 波兰 (Poland) 04 (移动家宽) - george
+  - 🇳🇬 尼日利亚 (Nigeria) 05 (家宽) R63 - george
 rules:
 - MATCH,PROXIES
