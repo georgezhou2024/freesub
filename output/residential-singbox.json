@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - george",
+      "server": "87.82.61.108",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 01 (家宽) - george",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - george",
       "server": "126.25.69.241",
       "server_port": 2082,
       "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
@@ -16,37 +24,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 02 (家宽) - george",
-      "server": "87.82.61.106",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 03 (家宽) - george",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - george",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - george",
       "server": "103.225.22.54",
       "server_port": 56780,
       "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
@@ -56,6 +35,27 @@
         "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
         "headers": {
           "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - george",
+      "server": "42.200.230.114",
+      "server_port": 443,
+      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fastcdn.hoyoverse.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA",
+          "short_id": "f3d8f175622f37"
         }
       }
     },
@@ -72,59 +72,26 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - george",
-      "server": "206.1.96.242",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "0tOUnml_H3lHtCC4DUt6FQIt4V3aU452"
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 07 (移动家宽) - george",
-      "server": "91.108.249.147",
-      "server_port": 8080,
-      "uuid": "62042f4d-edda-48f7-9988-6e4e99c2ee2b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "igra.njservice.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs",
-          "short_id": "4cc13b9ea2272f0e"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - george",
-        "🇬🇧 英国 (United Kingdom) 02 (家宽) - george",
-        "🇻🇳 越南 (Vietnam) 03 (家宽) - george",
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) - george",
+        "🇯🇵 日本 (Japan) 02 (家宽) - george",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - george",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - george",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george",
-        "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - george",
-        "🇵🇱 波兰 (Poland) 07 (移动家宽) - george"
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - george",
-        "🇬🇧 英国 (United Kingdom) 02 (家宽) - george",
-        "🇻🇳 越南 (Vietnam) 03 (家宽) - george",
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) - george",
+        "🇯🇵 日本 (Japan) 02 (家宽) - george",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - george",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - george",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george",
-        "🇹🇷 土耳其 (Turkey) 06 (移动家宽) - george",
-        "🇵🇱 波兰 (Poland) 07 (移动家宽) - george"
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
