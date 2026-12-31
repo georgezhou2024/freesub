@@ -11,14 +11,7 @@ proxies:
   type: vless
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 - name: 🇻🇳 越南 (Vietnam) 02 - george
-  server: 171.244.3.121
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇻🇳 越南 (Vietnam) 03 - george
-  server: 171.244.3.5
+  server: 171.244.3.2
   port: 19999
   udp: true
   type: ss
@@ -31,7 +24,6 @@ proxy-groups:
   - AUTO
   - 🇻🇳 越南 (Vietnam) 01 - george
   - 🇻🇳 越南 (Vietnam) 02 - george
-  - 🇻🇳 越南 (Vietnam) 03 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -39,6 +31,5 @@ proxy-groups:
   proxies:
   - 🇻🇳 越南 (Vietnam) 01 - george
   - 🇻🇳 越南 (Vietnam) 02 - george
-  - 🇻🇳 越南 (Vietnam) 03 - george
 rules:
 - MATCH,PROXIES
