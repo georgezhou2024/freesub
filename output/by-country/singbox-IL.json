@@ -15,7 +15,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -27,7 +27,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇱 以色列 (Israel) 02 - george",
-      "server": "79.176.255.9",
+      "server": "79.176.255.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -35,7 +35,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇱 以色列 (Israel) 03 - george",
-      "server": "79.176.255.18",
+      "server": "79.176.255.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -49,24 +49,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇮🇱 以色列 (Israel) 05 - george",
-      "server": "79.176.255.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "79.176.255.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -91,23 +83,21 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇮🇱 以色列 (Israel) 07 - george",
-      "server": "79.176.255.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+      "server": "platform103.golnamakcert.top",
+      "server_port": 80,
+      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
+      "transport": {
+        "type": "ws",
+        "path": "/platform103"
       }
     },
     {
       "type": "vmess",
       "tag": "🇮🇱 以色列 (Israel) 08 - george",
-      "server": "79.176.255.6",
-      "server_port": 11371,
+      "server": "169.150.248.97",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -119,14 +109,56 @@
     {
       "type": "vmess",
       "tag": "🇮🇱 以色列 (Israel) 09 - george",
-      "server": "169.150.248.97",
-      "server_port": 1270,
+      "server": "79.176.255.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇱 以色列 (Israel) 10 - george",
+      "server": "platform117.golnamakcert.top",
+      "server_port": 80,
+      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
+      "transport": {
+        "type": "ws",
+        "path": "/platform117",
+        "headers": {
+          "Host": "platform117.halalkhor.info"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇱 以色列 (Israel) 11 - george",
+      "server": "platform109.golnamakcert.top",
+      "server_port": 80,
+      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
+      "transport": {
+        "type": "ws",
+        "path": "/platform109",
+        "headers": {
+          "Host": "platform109.halalkhor.info"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇱 以色列 (Israel) 12 - george",
+      "server": "platform107.golnamakcert.top",
+      "server_port": 80,
+      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
+      "transport": {
+        "type": "ws",
+        "path": "/platform107",
+        "headers": {
+          "Host": "platform107.halalkhor.info"
+        }
       }
     },
     {
@@ -142,7 +174,10 @@
         "🇮🇱 以色列 (Israel) 06 - george",
         "🇮🇱 以色列 (Israel) 07 - george",
         "🇮🇱 以色列 (Israel) 08 - george",
-        "🇮🇱 以色列 (Israel) 09 - george"
+        "🇮🇱 以色列 (Israel) 09 - george",
+        "🇮🇱 以色列 (Israel) 10 - george",
+        "🇮🇱 以色列 (Israel) 11 - george",
+        "🇮🇱 以色列 (Israel) 12 - george"
       ]
     },
     {
@@ -157,7 +192,10 @@
         "🇮🇱 以色列 (Israel) 06 - george",
         "🇮🇱 以色列 (Israel) 07 - george",
         "🇮🇱 以色列 (Israel) 08 - george",
-        "🇮🇱 以色列 (Israel) 09 - george"
+        "🇮🇱 以色列 (Israel) 09 - george",
+        "🇮🇱 以色列 (Israel) 10 - george",
+        "🇮🇱 以色列 (Israel) 11 - george",
+        "🇮🇱 以色列 (Israel) 12 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 越南 (Vietnam) 01 - george
-  server: 171.244.3.5
+  server: 171.244.3.2
   port: 19999
   udp: true
   type: ss
@@ -30,26 +30,6 @@ proxies:
     short-id: 602f784758e1b5c1
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇻🇳 越南 (Vietnam) 04 - george
-  server: 171.244.3.121
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇻🇳 越南 (Vietnam) 05 - george
-  server: 171.244.3.5
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -58,8 +38,6 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 01 - george
   - 🇻🇳 越南 (Vietnam) 02 - george
   - 🇻🇳 越南 (Vietnam) 03 - george
-  - 🇻🇳 越南 (Vietnam) 04 - george
-  - 🇻🇳 越南 (Vietnam) 05 - george
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,7 +46,5 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 01 - george
   - 🇻🇳 越南 (Vietnam) 02 - george
   - 🇻🇳 越南 (Vietnam) 03 - george
-  - 🇻🇳 越南 (Vietnam) 04 - george
-  - 🇻🇳 越南 (Vietnam) 05 - george
 rules:
 - MATCH,PROXIES
