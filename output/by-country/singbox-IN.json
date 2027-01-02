@@ -35,27 +35,6 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 04 - george",
-      "server": "155.117.141.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 05 - george",
       "server": "155.117.141.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -65,7 +44,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -76,20 +55,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 06 - george",
-      "server": "155.117.141.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 07 - george",
+      "tag": "🇮🇳 印度 (India) 05 - george",
       "server": "155.117.141.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -101,8 +67,21 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 06 - george",
+      "server": "155.117.141.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 08 - george",
+      "tag": "🇮🇳 印度 (India) 07 - george",
       "server": "178.212.35.198",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
@@ -111,13 +90,25 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
           "short_id": "6bdc8320"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 08 - george",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
       }
     },
     {
@@ -142,55 +133,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 10 - george",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "in-152.67.8.205-0179"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 11 - george",
-      "server": "155.117.141.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 12 - george",
-      "server": "103.227.210.196",
-      "server_port": 443,
-      "uuid": "57baed4d-3d0b-450a-b146-593b7de22b72",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs",
-          "short_id": "8a3e55808583dedd"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -203,10 +145,7 @@
         "🇮🇳 印度 (India) 06 - george",
         "🇮🇳 印度 (India) 07 - george",
         "🇮🇳 印度 (India) 08 - george",
-        "🇮🇳 印度 (India) 09 - george",
-        "🇮🇳 印度 (India) 10 - george",
-        "🇮🇳 印度 (India) 11 - george",
-        "🇮🇳 印度 (India) 12 - george"
+        "🇮🇳 印度 (India) 09 - george"
       ]
     },
     {
@@ -221,10 +160,7 @@
         "🇮🇳 印度 (India) 06 - george",
         "🇮🇳 印度 (India) 07 - george",
         "🇮🇳 印度 (India) 08 - george",
-        "🇮🇳 印度 (India) 09 - george",
-        "🇮🇳 印度 (India) 10 - george",
-        "🇮🇳 印度 (India) 11 - george",
-        "🇮🇳 印度 (India) 12 - george"
+        "🇮🇳 印度 (India) 09 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

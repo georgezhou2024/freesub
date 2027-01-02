@@ -43,39 +43,6 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 04 - george",
-      "server": "153.76.190.31",
-      "server_port": 2083,
-      "uuid": "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇿 捷克 (Czech) 05 - george",
-      "server": "91.146.124.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 06 - george",
       "server": "91.146.124.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -95,6 +62,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇨🇿 捷克 (Czech) 05 - george",
+      "server": "91.146.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -103,8 +83,7 @@
         "🇨🇿 捷克 (Czech) 02 - george",
         "🇨🇿 捷克 (Czech) 03 - george",
         "🇨🇿 捷克 (Czech) 04 - george",
-        "🇨🇿 捷克 (Czech) 05 - george",
-        "🇨🇿 捷克 (Czech) 06 - george"
+        "🇨🇿 捷克 (Czech) 05 - george"
       ]
     },
     {
@@ -115,8 +94,7 @@
         "🇨🇿 捷克 (Czech) 02 - george",
         "🇨🇿 捷克 (Czech) 03 - george",
         "🇨🇿 捷克 (Czech) 04 - george",
-        "🇨🇿 捷克 (Czech) 05 - george",
-        "🇨🇿 捷克 (Czech) 06 - george"
+        "🇨🇿 捷克 (Czech) 05 - george"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
